@@ -1,0 +1,90 @@
+[
+{
+"q": "Jaki jest pierwszy krok schematu rozwiązywania problemów?",
+"a": [
+"Dzwonię do serwisu",
+"Opisuję problem: co, od kiedy, jaki komunikat",
+"Kupuję nowy komputer",
+"Odinstalowuję programy"
+],
+"c": 1,
+"e": "Dokładny opis problemu to połowa sukcesu."
+},
+{
+"q": "Jak zamknąć program, który „nie odpowiada”?",
+"a": [
+"Ctrl + C",
+"Menedżer zadań (Ctrl + Shift + Esc) → Zakończ zadanie",
+"Wyłączyć monitor",
+"Win + D"
+],
+"c": 1,
+"e": "Menedżer zadań pozwala zakończyć zawieszony program."
+},
+{
+"q": "Co najczęściej pomaga przy problemach technicznych?",
+"a": [
+"Ponowne uruchomienie",
+"Uderzenie w obudowę",
+"Zmiana tapety",
+"Nic"
+],
+"c": 0,
+"e": "Ponowne uruchomienie rozwiązuje zaskakująco wiele problemów."
+},
+{
+"q": "Z jakich elementów składa się dobre polecenie dla AI?",
+"a": [
+"Tylko pytanie",
+"Rola, zadanie, kontekst, format",
+"Same słowa kluczowe",
+"Wykrzykniki"
+],
+"c": 1,
+"e": "Im więcej kontekstu i jasny format, tym lepsza odpowiedź."
+},
+{
+"q": "Co to są „halucynacje” AI?",
+"a": [
+"Błędy w grafice",
+"Zmyślone fakty podane pewnym tonem",
+"Wolne działanie",
+"Reklamy"
+],
+"c": 1,
+"e": "AI potrafi wymyślić przepisy, daty czy książki – dlatego sprawdzamy."
+},
+{
+"q": "Czego NIE wpisujesz do czatu AI?",
+"a": [
+"Pytania o przepis na pierogi",
+"Numeru PESEL i haseł",
+"Prośby o streszczenie artykułu",
+"Pytania o pogodę"
+],
+"c": 1,
+"e": "Danych osobowych, haseł, danych medycznych i firmowych nie podajemy AI."
+},
+{
+"q": "Przy wyborze narzędzia zaczynamy od…",
+"a": [
+"Najnowszej aplikacji",
+"Określenia potrzeby",
+"Najdroższego programu",
+"Losowania"
+],
+"c": 1,
+"e": "Najpierw potrzeba, potem narzędzie."
+},
+{
+"q": "Gdzie bezpłatnie nauczysz się kompetencji cyfrowych?",
+"a": [
+"Tylko na płatnych kursach",
+"Np. Navoica.pl, Microsoft Learn, Grow with Google",
+"Nigdzie",
+"Tylko w szkole"
+],
+"c": 1,
+"e": "Jest wiele bezpłatnych kursów online – warto zaplanować dalszą naukę."
+}
+]

@@ -1,0 +1,90 @@
+[
+{
+"q": "Dzięki czemu Word sam utworzy spis treści?",
+"a": [
+"Pogrubionym tytułom",
+"Stylom Nagłówek 1 i Nagłówek 2",
+"Dużej czcionce",
+"Kolorom"
+],
+"c": 1,
+"e": "Spis treści tworzy się z tytułów oznaczonych stylami nagłówków."
+},
+{
+"q": "Do czego służy korespondencja seryjna?",
+"a": [
+"Do pisania e-maili",
+"Do tworzenia wielu imiennych dokumentów z jednej listy",
+"Do drukowania",
+"Do tłumaczenia"
+],
+"c": 1,
+"e": "Jeden wzór + lista z Excela = wiele spersonalizowanych zaproszeń czy dyplomów."
+},
+{
+"q": "Co oznacza $ w adresie $F$1?",
+"a": [
+"Walutę",
+"Adres zablokowany przy kopiowaniu formuły",
+"Błąd",
+"Sumę"
+],
+"c": 1,
+"e": "Adres bezwzględny nie przesuwa się przy kopiowaniu – klawisz F4."
+},
+{
+"q": "Co zwróci =JEŻELI(D2>200;\"duży\";\"\") dla D2=150?",
+"a": [
+"duży",
+"pustą komórkę",
+"150",
+"błąd"
+],
+"c": 1,
+"e": "Warunek nie jest spełniony, więc wpisywana jest druga wartość – pusty tekst."
+},
+{
+"q": "Do czego służy tabela przestawna?",
+"a": [
+"Do rysowania",
+"Do szybkiego podsumowania dużych danych",
+"Do pisania tekstu",
+"Do drukowania"
+],
+"c": 1,
+"e": "Kilka kliknięć zamienia setki wierszy w czytelne podsumowanie."
+},
+{
+"q": "Jak zabezpieczyć domowe Wi-Fi?",
+"a": [
+"Zostawić bez hasła",
+"WPA2/WPA3, silne hasło, zmienione hasło do panelu routera",
+"Nazwać sieć swoim nazwiskiem",
+"Wyłączyć router"
+],
+"c": 1,
+"e": "To podstawowe ustawienia bezpieczeństwa sieci domowej."
+},
+{
+"q": "Co powinno być w Profilu firmy w Google?",
+"a": [
+"Tylko nazwa",
+"Adres, godziny otwarcia, telefon, zdjęcia, odpowiedzi na opinie",
+"Tylko logo",
+"Nic"
+],
+"c": 1,
+"e": "Kompletna i aktualna wizytówka przyciąga klientów."
+},
+{
+"q": "Jak odpowiadamy na negatywną opinię klienta?",
+"a": [
+"Nie odpowiadamy",
+"Uprzejmie, przepraszamy za konkretny problem i proponujemy kontakt",
+"Kasujemy ją",
+"Odpowiadamy ostro"
+],
+"c": 1,
+"e": "Spokojna, rzeczowa odpowiedź buduje zaufanie innych klientów."
+}
+]

@@ -1,0 +1,90 @@
+[
+{
+"q": "Która zasada dobrego plakatu jest NAJWAŻNIEJSZA?",
+"a": [
+"Jak najwięcej kolorów",
+"Jeden główny przekaz czytelny w 3 sekundy",
+"Dużo tekstu",
+"Różne czcionki"
+],
+"c": 1,
+"e": "Odbiorca w kilka sekund powinien wiedzieć, o co chodzi."
+},
+{
+"q": "Ile krojów pisma (czcionek) stosujemy w jednym projekcie?",
+"a": [
+"Maksymalnie 2",
+"Co najmniej 5",
+"Każdy tekst inną",
+"Nie ma znaczenia"
+],
+"c": 0,
+"e": "Maksymalnie 2 kroje pisma i 2–3 kolory dają spójny wygląd."
+},
+{
+"q": "Jak zamienić dokument Word na PDF?",
+"a": [
+"Zmienić nazwę pliku na .pdf",
+"Plik → Zapisz jako → PDF",
+"Zrobić zrzut ekranu",
+"Wysłać e-mailem"
+],
+"c": 1,
+"e": "Zmiana samej końcówki nazwy nie zmienia formatu pliku."
+},
+{
+"q": "Co oznacza licencja CC BY-NC?",
+"a": [
+"Wolno wszystko",
+"Tylko niekomercyjnie, z podaniem autora",
+"Nie wolno używać",
+"Tylko bez zmian"
+],
+"c": 1,
+"e": "NC (non-commercial) – tylko do użytku niekomercyjnego, BY – z podaniem autora."
+},
+{
+"q": "Czy każde zdjęcie z Google Grafiki można wstawić na plakat firmy?",
+"a": [
+"Tak, jest w internecie",
+"Nie – trzeba sprawdzić licencję",
+"Tak, jeśli je zmniejszymy",
+"Tak, jeśli podamy link"
+],
+"c": 1,
+"e": "To, że coś jest w internecie, nie znaczy, że jest darmowe. Szukaj zdjęć na licencjach CC lub w Pexels, Unsplash."
+},
+{
+"q": "Grafikę wygenerowała sztuczna inteligencja. Co robisz przed publikacją?",
+"a": [
+"Nic",
+"Oznaczam, że jest wygenerowana przez AI",
+"Podpisuję się jako autor zdjęcia",
+"Usuwam kolory"
+],
+"c": 1,
+"e": "Treści AI, zwłaszcza realistyczne obrazy, oznaczamy – wymagają tego regulaminy i przepisy UE."
+},
+{
+"q": "Gdzie zrobisz krótki film na komputerze z Windows 11 bez instalowania programu?",
+"a": [
+"Clipchamp",
+"Notatnik",
+"Kalkulator",
+"Paint"
+],
+"c": 0,
+"e": "Clipchamp jest wbudowany w Windows 11."
+},
+{
+"q": "Jakich danych nie wrzucamy do przypadkowych konwerterów PDF online?",
+"a": [
+"Przepisów kulinarnych",
+"Skanów dowodu i umów",
+"Plakatów",
+"Zdjęć krajobrazu"
+],
+"c": 1,
+"e": "Dokumenty z danymi osobowymi przetwarzamy programami na komputerze lub w zaufanych usługach."
+}
+]

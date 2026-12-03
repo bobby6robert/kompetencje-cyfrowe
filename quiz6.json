@@ -1,0 +1,90 @@
+[
+{
+"q": "Który skrót zapisuje plik?",
+"a": [
+"Ctrl + S",
+"Ctrl + Z",
+"Ctrl + P",
+"Alt + Tab"
+],
+"c": 0,
+"e": "Ctrl + S – zapisz, Ctrl + Z – cofnij, Ctrl + P – drukuj."
+},
+{
+"q": "Jak zrobić zrzut fragmentu ekranu w Windows?",
+"a": [
+"Win + L",
+"Win + Shift + S",
+"Ctrl + C",
+"Alt + F4"
+],
+"c": 1,
+"e": "Win + Shift + S otwiera narzędzie do zrzutu ekranu."
+},
+{
+"q": "Od jakiego znaku zaczyna się formuła w arkuszu?",
+"a": [
+"#",
+"=",
+"+",
+"@"
+],
+"c": 1,
+"e": "Każda formuła zaczyna się od znaku równości."
+},
+{
+"q": "Która formuła zsumuje komórki od B2 do B10?",
+"a": [
+"=SUMA(B2:B10)",
+"=B2+B10",
+"SUMA B2-B10",
+"=DODAJ(B2;B10)"
+],
+"c": 0,
+"e": "Funkcja SUMA z zakresem B2:B10."
+},
+{
+"q": "W komórce widać „#####”. Co to znaczy?",
+"a": [
+"Błąd w formule",
+"Kolumna jest za wąska",
+"Wirus",
+"Brak danych"
+],
+"c": 1,
+"e": "Wystarczy poszerzyć kolumnę – dwuklik na granicy nagłówków."
+},
+{
+"q": "Jak uruchomić pokaz slajdów od początku?",
+"a": [
+"F5",
+"Esc",
+"Ctrl + N",
+"F1"
+],
+"c": 0,
+"e": "F5 – pokaz od początku, Esc – koniec pokazu."
+},
+{
+"q": "Gdzie bezpiecznie instalujemy aplikacje?",
+"a": [
+"Z dowolnej strony",
+"Z oficjalnego sklepu lub strony producenta",
+"Z linku w SMS-ie",
+"Z pendrive'a kolegi"
+],
+"c": 1,
+"e": "Programy z nieznanych stron często zawierają wirusy."
+},
+{
+"q": "Ogłoszenie: „800 zł dziennie za odbieranie przelewów na swoje konto”. To…",
+"a": [
+"Dobra praca",
+"Oszustwo – praca dla przestępców",
+"Staż",
+"Wolontariat"
+],
+"c": 1,
+"e": "To tzw. „słupy” – można nieświadomie pomagać przestępcom."
+}
+]

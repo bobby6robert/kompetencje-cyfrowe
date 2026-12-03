@@ -1,0 +1,257 @@
+[
+{
+"t": "2FA (weryfikacja dwuetapowa)",
+"d": "Logowanie hasłem i dodatkowym potwierdzeniem, np. w aplikacji na telefonie. Chroni konto, nawet gdy ktoś pozna hasło.",
+"m": 4
+},
+{
+"t": "Adres bezwzględny",
+"d": "Adres komórki z dolarami, np. $F$1 – nie zmienia się przy kopiowaniu formuły (klawisz F4).",
+"m": 7
+},
+{
+"t": "Algorytm",
+"d": "Przepis krok po kroku, jak rozwiązać zadanie.",
+"m": 7
+},
+{
+"t": "Asystent AI",
+"d": "Program (np. ChatGPT, Gemini, Copilot), który odpowiada na pytania pisane zwykłym językiem.",
+"m": 5
+},
+{
+"t": "BLIK",
+"d": "Kod do płatności i przelewów telefonem. Nigdy nie podajemy go innym osobom.",
+"m": 2
+},
+{
+"t": "CERT Polska",
+"d": "Zespół reagujący na incydenty bezpieczeństwa w internecie. Podejrzane SMS-y przekazujemy na numer 8080.",
+"m": 4
+},
+{
+"t": "Chmura",
+"d": "Miejsce na serwerach firmy (Google Drive, OneDrive), gdzie przechowujemy pliki dostępne z każdego urządzenia.",
+"m": 1
+},
+{
+"t": "Creative Commons (CC)",
+"d": "Licencje mówiące, jak wolno używać cudzego utworu, np. CC BY – z podaniem autora.",
+"m": 3
+},
+{
+"t": "Cyberprzemoc",
+"d": "Przemoc w sieci: obraźliwe komentarze, ośmieszanie, publikowanie zdjęć bez zgody.",
+"m": 4
+},
+{
+"t": "Deepfake",
+"d": "Fałszywe zdjęcie, film lub nagranie głosu stworzone przez sztuczną inteligencję.",
+"m": 1
+},
+{
+"t": "Digital marketing",
+"d": "Promocja firmy, produktu lub usługi w internecie.",
+"m": 7
+},
+{
+"t": "Domena",
+"d": "Główna część adresu strony, np. gov.pl. Oszuści tworzą podobne, np. gov-pl.info.",
+"m": 1
+},
+{
+"t": "e-Doręczenia",
+"d": "Elektroniczny odpowiednik listu poleconego – pisma z urzędów przychodzą przez internet.",
+"m": 2
+},
+{
+"t": "ePUAP / login.gov.pl",
+"d": "Logowanie do usług publicznych (Profilem Zaufanym, przez bank, mObywatelem lub e-dowodem).",
+"m": 2
+},
+{
+"t": "Ergonomia",
+"d": "Takie ustawienie stanowiska pracy, żeby nie szkodziło zdrowiu: monitor na wysokości oczu, proste plecy.",
+"m": 4
+},
+{
+"t": "eZUS",
+"d": "Portal ZUS (dawniej PUE ZUS) – składki, zwolnienia lekarskie, wnioski o świadczenia.",
+"m": 2
+},
+{
+"t": "Filtr wyszukiwania",
+"d": "Ustawienie zawężające wyniki, np. tylko strony z ostatniego miesiąca.",
+"m": 1
+},
+{
+"t": "Formatowanie warunkowe",
+"d": "Automatyczne kolorowanie komórek w arkuszu, np. kwoty powyżej 200 zł na czerwono.",
+"m": 7
+},
+{
+"t": "Formuła",
+"d": "Obliczenie w arkuszu – zawsze zaczyna się od znaku =.",
+"m": 6
+},
+{
+"t": "Halucynacja AI",
+"d": "Zmyślona przez sztuczną inteligencję informacja podana bardzo pewnym tonem.",
+"m": 5
+},
+{
+"t": "Historia wersji",
+"d": "Zapisane wcześniejsze wersje dokumentu w chmurze – można do nich wrócić.",
+"m": 1
+},
+{
+"t": "IKP (Internetowe Konto Pacjenta)",
+"d": "Serwis pacjent.gov.pl: e-recepty, e-skierowania, wyniki i historia leczenia.",
+"m": 2
+},
+{
+"t": "Klucz dostępu (passkey)",
+"d": "Logowanie bez hasła – odciskiem palca, twarzą lub PIN-em telefonu.",
+"m": 4
+},
+{
+"t": "Kod QR",
+"d": "Kwadratowy kod, który po zeskanowaniu telefonem otwiera stronę lub plik.",
+"m": 3
+},
+{
+"t": "Kopia zapasowa 3-2-1",
+"d": "3 kopie danych, na 2 różnych nośnikach, 1 poza domem.",
+"m": 1
+},
+{
+"t": "Korespondencja seryjna",
+"d": "Tworzenie wielu imiennych dokumentów (zaproszeń, dyplomów) z jednego wzoru i listy w Excelu.",
+"m": 7
+},
+{
+"t": "Licencja",
+"d": "Zasady, na jakich wolno korzystać z programu, zdjęcia czy muzyki.",
+"m": 3
+},
+{
+"t": "Malware",
+"d": "Złośliwe oprogramowanie: wirusy, programy szpiegujące, trojany.",
+"m": 4
+},
+{
+"t": "Menedżer haseł",
+"d": "Program, który pamięta wszystkie hasła i generuje silne nowe.",
+"m": 4
+},
+{
+"t": "Menedżer zadań",
+"d": "Okno Windows (Ctrl + Shift + Esc) do zamykania programów, które nie odpowiadają.",
+"m": 5
+},
+{
+"t": "mObywatel",
+"d": "Aplikacja z mDowodem, prawem jazdy i usługami publicznymi, np. zastrzeżeniem PESEL.",
+"m": 2
+},
+{
+"t": "Netykieta",
+"d": "Zasady kulturalnego zachowania w internecie.",
+"m": 2
+},
+{
+"t": "Operator wyszukiwania",
+"d": "Znak lub słowo zawężające wyszukiwanie, np. cudzysłów, site:, filetype:.",
+"m": 1
+},
+{
+"t": "PDF",
+"d": "Format dokumentu, który wygląda tak samo na każdym urządzeniu – dobry do wysyłania CV i pism.",
+"m": 3
+},
+{
+"t": "Phishing",
+"d": "Fałszywa wiadomość podszywająca się pod bank, firmę lub urząd, by wyłudzić dane lub pieniądze.",
+"m": 4
+},
+{
+"t": "Profil Zaufany",
+"d": "Bezpłatne narzędzie do potwierdzania tożsamości i podpisywania wniosków online.",
+"m": 2
+},
+{
+"t": "Prompt (polecenie)",
+"d": "Polecenie dla sztucznej inteligencji: rola, zadanie, kontekst, format.",
+"m": 5
+},
+{
+"t": "Ransomware",
+"d": "Złośliwy program, który szyfruje pliki i żąda okupu.",
+"m": 4
+},
+{
+"t": "RODO",
+"d": "Przepisy o ochronie danych osobowych – m.in. prawo do dostępu i usunięcia swoich danych.",
+"m": 4
+},
+{
+"t": "Router",
+"d": "Urządzenie rozprowadzające internet w domu przez Wi-Fi i kable.",
+"m": 7
+},
+{
+"t": "Rozszerzenie pliku",
+"d": "Końcówka nazwy pliku mówiąca o jego typie, np. .docx, .pdf, .exe.",
+"m": 1
+},
+{
+"t": "Smishing",
+"d": "Oszustwo przez SMS, np. „dopłać 1,99 zł do paczki”.",
+"m": 4
+},
+{
+"t": "Styl (w Wordzie)",
+"d": "Gotowy zestaw formatowania, np. Nagłówek 1 – dzięki stylom powstaje spis treści.",
+"m": 7
+},
+{
+"t": "Tabela przestawna",
+"d": "Narzędzie Excela do szybkiego podsumowania dużych danych.",
+"m": 7
+},
+{
+"t": "Tożsamość cyfrowa",
+"d": "Wszystko, co można o nas znaleźć w internecie.",
+"m": 2
+},
+{
+"t": "UDW (ukryta kopia)",
+"d": "Pole w e-mailu ukrywające adresy odbiorców przed sobą nawzajem.",
+"m": 2
+},
+{
+"t": "Uprawnienia aplikacji",
+"d": "Dostęp aplikacji do aparatu, mikrofonu, lokalizacji czy kontaktów – warto je ograniczać.",
+"m": 4
+},
+{
+"t": "Vishing",
+"d": "Oszustwo przez telefon, np. „pracownik banku” proszący o instalację aplikacji.",
+"m": 4
+},
+{
+"t": "VPN",
+"d": "Szyfrowane połączenie z internetem – przydatne w publicznych sieciach i przy pracy zdalnej.",
+"m": 7
+},
+{
+"t": "Wynik organiczny",
+"d": "Wynik wyszukiwania wybrany przez algorytm, a nie opłacony (nie „Sponsorowane”).",
+"m": 1
+},
+{
+"t": "Zastrzeżenie PESEL",
+"d": "Bezpłatna blokada w mObywatelu lub na gov.pl chroniąca przed kredytem na nasze dane.",
+"m": 2
+}
+]

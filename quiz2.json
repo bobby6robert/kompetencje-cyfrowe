@@ -1,0 +1,90 @@
+[
+{
+"q": "Piszesz do kilkunastu osób naraz i nie chcesz ujawniać ich adresów. Którego pola używasz?",
+"a": [
+"Do",
+"DW",
+"UDW",
+"Temat"
+],
+"c": 2,
+"e": "UDW (ukryta kopia) ukrywa adresy odbiorców przed sobą nawzajem – to także wymóg ochrony danych."
+},
+{
+"q": "Która wiadomość ma najlepszy temat do pracodawcy?",
+"a": [
+"(brak tematu)",
+"Hej!",
+"Aplikacja na stanowisko: kasjer – Anna Nowak",
+"Ważne!!!"
+],
+"c": 2,
+"e": "Temat ma być krótki i konkretny: czego dotyczy wiadomość i kto pisze."
+},
+{
+"q": "Gdzie sprawdzisz e-receptę i wyniki badań?",
+"a": [
+"eZUS",
+"Internetowe Konto Pacjenta (pacjent.gov.pl)",
+"e-Doręczenia",
+"Bankowość elektroniczna"
+],
+"c": 1,
+"e": "Internetowe Konto Pacjenta (IKP) pokazuje e-recepty, e-skierowania i historię leczenia."
+},
+{
+"q": "Do czego służy zastrzeżenie numeru PESEL?",
+"a": [
+"Do zmiany numeru PESEL",
+"Chroni przed wzięciem kredytu na Twoje dane",
+"Do logowania w banku",
+"Do zmiany adresu"
+],
+"c": 1,
+"e": "Bank musi sprawdzić zastrzeżenie przed udzieleniem kredytu – oszust nie weźmie pożyczki na Twoje dane."
+},
+{
+"q": "„Pracownik banku” prosi o kod BLIK i instalację AnyDesk. Co robisz?",
+"a": [
+"Podaję kod",
+"Instaluję aplikację",
+"Rozłączam się i dzwonię do banku na numer z karty",
+"Podaję tylko login"
+],
+"c": 2,
+"e": "Bank nigdy nie prosi o kod BLIK ani o instalację aplikacji do zdalnej pomocy."
+},
+{
+"q": "Czym jest e-Doręczenie?",
+"a": [
+"Paczką od kuriera",
+"Elektronicznym listem poleconym z urzędu",
+"SMS-em z banku",
+"Wiadomością na Messengerze"
+],
+"c": 1,
+"e": "e-Doręczenia to elektroniczny odpowiednik listu poleconego za potwierdzeniem odbioru."
+},
+{
+"q": "Co oznacza pisanie WIELKIMI LITERAMI w internecie?",
+"a": [
+"Ważną informację",
+"Krzyk",
+"Uprzejmość",
+"Nic szczególnego"
+],
+"c": 1,
+"e": "Wielkie litery w sieci odbierane są jak krzyk – to łamanie netykiety."
+},
+{
+"q": "Dlaczego warto sprawdzić swoje imię i nazwisko w Google?",
+"a": [
+"Żeby zobaczyć, co widzą o Tobie np. pracodawcy",
+"Żeby zmienić hasło",
+"Żeby założyć konto",
+"Nie warto"
+],
+"c": 0,
+"e": "Pracodawcy często sprawdzają kandydatów w sieci – warto zadbać o swoją tożsamość cyfrową."
+}
+]

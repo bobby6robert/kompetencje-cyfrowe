@@ -1,0 +1,167 @@
+[
+ {
+  "q": "Które hasło jest najsilniejsze?",
+  "a": [
+   "Ania2010",
+   "qwerty123",
+   "Pies!Kubek!Most!Rano9",
+   "Lublin2026"
+  ],
+  "c": 2,
+  "e": "Długie hasło z kilku niezwiązanych słów jest najtrudniejsze do złamania."
+ },
+ {
+  "q": "Do którego konta hasło musi być szczególnie silne i unikalne?",
+  "a": [
+   "Do gry",
+   "Do poczty e-mail",
+   "Do sklepu",
+   "Do forum"
+  ],
+  "c": 1,
+  "e": "Przez pocztę można zresetować hasła do wszystkich innych kont."
+ },
+ {
+  "q": "Co daje weryfikacja dwuetapowa?",
+  "a": [
+   "Szybsze logowanie",
+   "Złodziej z samym hasłem nie wejdzie na konto",
+   "Darmowy internet",
+   "Nic"
+  ],
+  "c": 1,
+  "e": "Oprócz hasła potrzebne jest potwierdzenie np. w telefonie."
+ },
+ {
+  "q": "SMS: „Dopłać 1,99 zł do paczki: inpost-paczka24.com”. Co robisz?",
+  "a": [
+   "Płacę",
+   "Przekazuję SMS na 8080 i usuwam",
+   "Odpisuję",
+   "Klikam, żeby sprawdzić"
+  ],
+  "c": 1,
+  "e": "8080 to numer CERT Polska do zgłaszania podejrzanych SMS-ów."
+ },
+ {
+  "q": "Na komputerze pojawił się komunikat „Zapłać okup, pliki są zaszyfrowane”. Pierwszy krok?",
+  "a": [
+   "Zapłacić",
+   "Odłączyć komputer od sieci i powiadomić przełożonego",
+   "Wyłączyć monitor",
+   "Zignorować"
+  ],
+  "c": 1,
+  "e": "Odcinamy komputer od sieci, nie płacimy okupu, zgłaszamy incydent. Ratunkiem jest kopia zapasowa."
+ },
+ {
+  "q": "Które z poniższych to dane osobowe?",
+  "a": [
+   "Tylko PESEL",
+   "Imię i nazwisko, telefon, zdjęcie, lokalizacja",
+   "Tylko numer dowodu",
+   "Tylko adres"
+  ],
+  "c": 1,
+  "e": "Dane osobowe to wszystkie informacje pozwalające zidentyfikować osobę."
+ },
+ {
+  "q": "Co oznacza zasada 20-20-20?",
+  "a": [
+   "20 minut ćwiczeń dziennie",
+   "Co 20 minut patrz przez 20 sekund na coś odległego o 6 m",
+   "20 haseł",
+   "20 przerw dziennie"
+  ],
+  "c": 1,
+  "e": "To odpoczynek dla oczu przy pracy z ekranem."
+ },
+ {
+  "q": "Gdzie oddać zużyty telefon?",
+  "a": [
+   "Do kosza",
+   "Do PSZOK lub sklepu",
+   "Do pojemnika na plastik",
+   "Do lasu"
+  ],
+  "c": 1,
+  "e": "Elektroodpady oddajemy do PSZOK lub sklepu – wcześniej usuwamy dane."
+ },
+ {
+  "q": "„Pracownik banku” dzwoni i prosi o instalację aplikacji AnyDesk, żeby „zablokować kredyt”. Co robisz?",
+  "a": [
+   "Instaluję – to dla mojego bezpieczeństwa",
+   "Rozłączam się i dzwonię do banku na numer z karty",
+   "Podaję tylko login, bez hasła",
+   "Instaluję, ale potem ją usuwam"
+  ],
+  "c": 1,
+  "e": "Bank nigdy nie każe instalować aplikacji do zdalnego dostępu. AnyDesk daje oszustowi pełną kontrolę nad telefonem."
+ },
+ {
+  "q": "Który adres to naprawdę strona banku PKO BP?",
+  "a": [
+   "pkobp.pl.logowanie24.com",
+   "www.pkobp.pl/logowanie",
+   "pkobp-weryfikacja.pl",
+   "pkobp.pl@secure-login.net"
+  ],
+  "c": 1,
+  "e": "Liczy się domena tuż przed pierwszym pojedynczym „/”. Wszystko przed znakiem @ przeglądarka pomija."
+ },
+ {
+  "q": "Koleżanka pisze na Messengerze: „Pożyczysz 400 zł na BLIK? Oddam wieczorem”. Co robisz?",
+  "a": [
+   "Wysyłam kod BLIK – to koleżanka",
+   "Proszę o zdjęcie dowodu",
+   "Dzwonię do niej zwykłym telefonem i pytam",
+   "Wysyłam kod, ale tylko na 100 zł"
+  ],
+  "c": 2,
+  "e": "Konta na Messengerze są często przejmowane. Kod BLIK to jak gotówka – sprawdź prośbę innym kanałem."
+ },
+ {
+  "q": "Kłódka 🔒 przy adresie strony oznacza, że:",
+  "a": [
+   "strona jest uczciwa i bezpieczna",
+   "połączenie jest szyfrowane – ale strona może być fałszywa",
+   "strona należy do banku",
+   "strona sprawdzona przez policję"
+  ],
+  "c": 1,
+  "e": "Oszuści też mają kłódkę. Kłódka chroni przed podsłuchem, ale nie mówi, kto jest po drugiej stronie."
+ },
+ {
+  "q": "Strona haveibeenpwned.com pokazała, że Twój e-mail był w wycieku z hasłem. Co robisz?",
+  "a": [
+   "Nic, to stare dane",
+   "Zmieniam hasło w tym serwisie i wszędzie, gdzie mam takie samo, włączam weryfikację dwuetapową",
+   "Zakładam nowy adres e-mail i porzucam stary",
+   "Wpisuję hasło na tej stronie, żeby sprawdzić, czy wyciekło"
+  ],
+  "c": 1,
+  "e": "Wyciekłe hasła są testowane na innych serwisach. Na stronach sprawdzających nigdy nie wpisujemy hasła."
+ },
+ {
+  "q": "Sprzedajesz telefon. Co robisz PRZED przywróceniem ustawień fabrycznych?",
+  "a": [
+   "Nic – reset wszystko załatwia",
+   "Robię kopię i wylogowuję się z konta Google (wyłączam „Znajdź urządzenie”)",
+   "Wyjmuję tylko kartę SIM",
+   "Usuwam same zdjęcia"
+  ],
+  "c": 1,
+  "e": "Po resecie bez wylogowania włącza się blokada FRP – nowy właściciel nie uruchomi telefonu bez Twojego hasła."
+ },
+ {
+  "q": "Dzwoni „wnuczek” z nieznanego numeru: miał wypadek, potrzebuje pieniędzy, „nie mów mamie”. Co robisz?",
+  "a": [
+   "Przekazuję pieniądze koledze, który przyjdzie",
+   "Rozłączam się i oddzwaniam na znany mi numer wnuczka lub do rodziny",
+   "Pytam, ile dokładnie potrzebuje",
+   "Proszę, żeby zadzwonił później"
+  ],
+  "c": 1,
+  "e": "Pośpiech, strach i tajemnica to znaki oszustwa. Sprawdź informację, dzwoniąc na numer, który znasz."
+ }
+]
