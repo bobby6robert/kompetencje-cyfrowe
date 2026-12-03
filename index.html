@@ -478,6 +478,10 @@ const GRY=[
  ['role','📞','Karty ról','Scenki „telefon od oszusta” – karta oszusta i rozmówcy na ekranie.',4],
  ['flagi','🚩','Czerwone flagi','Znajdź podejrzane miejsca w fałszywym e-mailu i SMS-ie.',4],
  ['escape5','🤖','Escape room – Bunt sztucznej inteligencji','9 pokoi z modułu V, sejf z dwoma zamkami, punkty. Gra drużynowa.',5],
+ ['escape1','🌀','Escape room – Zaginiony plik','9 pokoi z modułu I (wyszukiwanie, wiarygodność, pliki, chmura), sejf z dwoma zamkami. Gra drużynowa.',1],['tablica1','📺','Tablica: Zaginiony plik','Dla trenera: postęp drużyn, punkty i ranking (moduł I).',1],
+ ['escape2','🎭','Escape room – Afera w czacie','9 pokoi z modułu II (e-mail, netykieta, e-urząd, współpraca), sejf z dwoma zamkami. Gra drużynowa.',2],['tablica2','📺','Tablica: Afera w czacie','Dla trenera: postęp drużyn, punkty i ranking (moduł II).',2],
+ ['escape3','🖨','Escape room – Sabotaż w drukarni','9 pokoi z modułu III (Word, Canva, licencje, formaty, dostępność), sejf z dwoma zamkami. Gra drużynowa.',3],['tablica3','📺','Tablica: Sabotaż w drukarni','Dla trenera: postęp drużyn, punkty i ranking (moduł III).',3],
+ ['escape7','⏰','Escape room – Rekrutacja na czas','9 pokoi z modułu VII (CV, list, oferty, rozmowa online), sejf z dwoma zamkami. Gra drużynowa.',7],['tablica7','📺','Tablica: Rekrutacja na czas','Dla trenera: postęp drużyn, punkty i ranking (moduł VII).',7],
  ['escape6','🖥','Escape room – Awaria w biurze','9 pokoi z modułu VI (Windows, przeglądarka, Word, Excel), sejf z dwoma zamkami. Gra drużynowa.',6],['tablica6','📺','Tablica: Awaria w biurze','Dla trenera: postęp drużyn, punkty i ranking (moduł VI).',6],
  ['tablica5','📺','Tablica: Bunt sztucznej inteligencji','Dla trenera: postęp drużyn, punkty i ranking (moduł V).',5],
  ['pismo','✍️','Wylosuj sprawę','Pismo z pomocą AI: 8 spraw z życia i gotowe polecenie.',5],
@@ -1468,6 +1472,267 @@ const E6B=[
 [1,'Drukarka nie drukuje i pokazuje „brak papieru”. Co najpierw?',['Włożyć papier','Przeinstalować Windows','Zmienić hasło Wi-Fi','Kupić nową drukarkę'],1,'Najprostsze rozwiązanie najpierw.'],
 [3,'W kolejce drukowania „wisi” dokument i blokuje inne. Co zrobić?',['Otworzyć kolejkę drukarki i anulować zawieszony dokument','Wyłączyć monitor','Zmienić czcionkę','Usunąć Worda'],1,'Kolejka wydruku.']]}
 ];
+const E1B=[
+{n:'Sprytne wyszukiwanie',in:'Szef potrzebuje informacji na już. {q} Wpisz NUMER najlepszego zapytania.',h:'Operatory Google: "dokładna fraza", site:, filetype:, minus wyklucza słowo.',Q:[
+[1,'Szuka dokładnego cytatu „kompetencje cyfrowe dorosłych”.',['"kompetencje cyfrowe dorosłych"','kompetencje OR cyfrowe','kompetencje-cyfrowe-dorosłych.exe','cyfrowe dorosłych kompetencje?'],1,'Cudzysłów = dokładna fraza.'],
+[1,'Szuka przepisu na pierogi, ale bez mięsa.',['pierogi przepis -mięso','pierogi + mięso','"pierogi mięso"','pierogi site:mięso'],1,'Minus wyklucza słowo.'],
+[2,'Chce wyniki tylko ze strony gov.pl o dowodzie osobistym.',['dowód osobisty site:gov.pl','dowód osobisty gov','site dowód osobisty','"gov.pl" OR dowód'],1,'site: ogranicza do jednej strony.'],
+[2,'Szuka gotowego PDF z regulaminem rekrutacji.',['regulamin rekrutacji filetype:pdf','regulamin rekrutacji pdf.exe','"filetype" regulamin','regulamin -pdf'],1,'filetype: wybiera typ pliku.'],
+[3,'Szuka raportów GUS o internecie w PDF wyłącznie z gus.gov.pl.',['raport internet filetype:pdf site:gus.gov.pl','raport internet GUS','"site:gus" internet','internet -gus filetype'],1,'Można łączyć operatory.'],
+[3,'Chce zobaczyć artykuły tylko z ostatniego tygodnia.',['Narzędzia → Czas → Ostatni tydzień','Dopisać „nowe” do zapytania','Odświeżyć stronę F5','Wyszukać w trybie incognito'],1,'Filtr czasu w Narzędziach Google.']]},
+{n:'Fake news',in:'W sieci krąży wiadomość. {q} Wpisz NUMER.',h:'Sprawdź źródło, datę, autora i czy inne poważne serwisy o tym piszą.',Q:[
+[1,'„Pilne! Od jutra zakaz jazdy samochodem w Lublinie!!!” – co robisz najpierw?',['Sprawdzam na oficjalnej stronie miasta / w kilku serwisach','Udostępniam znajomym','Wierzę, bo dużo wykrzykników','Kasuję samochód'],1,'Szukaj potwierdzenia w wiarygodnych źródłach.'],
+[1,'Który sygnał najbardziej wskazuje na fałszywą informację?',['Brak autora i źródła, dużo emocji i WIELKICH LITER','Podany autor i data','Link do oficjalnego komunikatu','Spokojny, rzeczowy język'],1,'Emocje zamiast faktów.'],
+[2,'Zdjęcie „powodzi w Lublinie wczoraj” wygląda znajomo. Jak sprawdzić?',['Wyszukiwanie obrazem (Google Lens)','Powiększyć zdjęcie','Zapytać w komentarzach','Zmienić jasność'],1,'Lens pokaże, gdzie zdjęcie było wcześniej.'],
+[2,'Artykuł z 2015 r. udostępniany jako „dzisiejszy”. Co sprawdzić?',['Datę publikacji','Kolor strony','Liczbę reklam','Długość tytułu'],1,'Stare newsy wracają jako nowe.'],
+[3,'Strona „wiadomosci-24-pl.info” podaje sensację. Co jest najbardziej podejrzane?',['Dziwna domena podszywająca się pod znany serwis','Polski język','Zdjęcie w artykule','Data publikacji'],1,'Domena udająca znane media.'],
+[3,'Gdzie sprawdzić popularne fałszywki w Polsce?',['Serwisy fact-checkingowe (np. Demagog, Konkret24)','Na forum anonimowym','W reklamach','W spamie'],1,'Fact-checking.']]},
+{n:'Foldery i porządek',in:'Na Pulpicie szefa jest 300 plików. {q} Wpisz NUMER.',h:'Logiczne foldery, czytelne nazwy z datą, bez polskich znaków w nazwach do wysyłki.',Q:[
+[1,'Najlepsza nazwa pliku z umową z 2026 r.?',['2026-03-15_umowa_Kowalski.docx','nowy dokument (3).docx','asdf.docx','umowa ostateczna NAPRAWDE ostateczna.docx'],1,'Data + treść + kto.'],
+[1,'Jak utworzyć nowy folder w Eksploratorze?',['Prawy przycisk → Nowy → Folder (lub Ctrl+Shift+N)','Ctrl + P','Plik → Drukuj','Kosz → Opróżnij'],1,'Nowy folder.'],
+[2,'Najlepszy układ folderów firmy?',['Klienci → Kowalski → 2026 → Umowy','Wszystko na Pulpicie','Jeden folder „Różne”','Foldery nazwane kolorami'],1,'Od ogółu do szczegółu.'],
+[2,'Dlaczego daty w nazwach piszemy jako RRRR-MM-DD?',['Pliki same ułożą się chronologicznie','Bo tak ładniej','Bo krócej','Bo Windows tego wymaga'],1,'Sortowanie alfabetyczne = chronologiczne.'],
+[3,'Jak zmienić nazwę 20 zdjęć naraz na „wycieczka (1)”, „wycieczka (2)”…?',['Zaznaczyć wszystkie → F2 → wpisać „wycieczka” → Enter','Zmieniać każde osobno','Spakować do ZIP','Nie da się'],1,'F2 na wielu plikach.'],
+[3,'Jak zobaczyć, który folder zajmuje najwięcej miejsca?',['Ustawienia → System → Magazyn','Kosz','Pasek zadań','Kalkulator'],1,'Magazyn pokazuje zajęte miejsce.']]},
+{n:'Chmura',in:'Szef chce mieć pliki w chmurze. {q} Wpisz NUMER.',h:'Dysk Google / OneDrive: synchronizacja, udostępnianie, wersje plików.',Q:[
+[1,'Co daje zapis pliku w chmurze?',['Dostęp z każdego urządzenia z internetem','Plik działa bez prądu','Plik staje się mniejszy','Nikt nie może go otworzyć'],1,'Dostęp z różnych urządzeń.'],
+[1,'Która usługa to chmura Microsoftu?',['OneDrive','Paint','Notatnik','Edge'],1,'One…'],
+[2,'Jak udostępnić plik tylko do podglądu?',['Udostępnij → uprawnienia „Wyświetlający”','Wysłać hasło do konta','Udostępnić jako „Edytor”','Wydrukować'],1,'Rola wyświetlającego.'],
+[2,'Kolega nadpisał plik w chmurze. Jak odzyskać poprzednią wersję?',['Historia wersji pliku','Kosz w komputerze','Ctrl + Z na pulpicie','Nie da się'],1,'Chmura pamięta wersje.'],
+[3,'Link „każdy, kto ma link, może edytować” do pliku z danymi klientów. Co zrobić?',['Zmienić na dostęp tylko dla wybranych osób','Zostawić – tak wygodniej','Wysłać link na Facebooku','Zmienić nazwę pliku'],1,'Ogranicz dostęp do danych osobowych.'],
+[3,'Ile miejsca daje darmowe konto Google (Dysk + Gmail + Zdjęcia)?',['15 GB','1 TB','100 MB','bez limitu'],1,'Wspólne 15 GB.']]},
+{n:'Wiarygodne źródła',in:'Trzeba przygotować informację dla klienta. {q} Wpisz NUMER.',h:'Oficjalne strony (.gov.pl), instytucje, autorzy z nazwiskiem, aktualna data.',Q:[
+[1,'Najlepsze źródło informacji o dowodzie osobistym?',['gov.pl','Forum anonimowe','Komentarz na Facebooku','Reklama w grze'],1,'Strona rządowa.'],
+[1,'Kto pisze hasła w Wikipedii?',['Wolontariusze – warto sprawdzać przypisy','Rząd','Tylko profesorowie','Sztuczna inteligencja'],1,'Przypisy na dole.'],
+[2,'Informacja o lekach – najbardziej wiarygodne źródło?',['Ulotka leku / strona instytucji medycznej / lekarz','Influencer','Komentarz pod filmem','Łańcuszek SMS'],1,'Źródła medyczne.'],
+[2,'Strona ma kłódkę przy adresie. Co to oznacza?',['Połączenie jest szyfrowane – ale treść może być nieprawdziwa','Wszystko na stronie jest prawdą','Strona jest rządowa','Strona nie ma reklam'],1,'Kłódka ≠ prawda.'],
+[3,'Jak sprawdzić, kto stoi za stroną?',['Zakładka „O nas”, „Kontakt”, dane firmy, rejestr KRS/CEIDG','Kolor logo','Liczba polubień','Długość adresu'],1,'Dane właściciela.'],
+[3,'Dwa źródła podają różne dane. Co robisz?',['Szukam trzeciego, niezależnego, najlepiej oficjalnego źródła','Wybieram ładniejsze','Wybieram pierwsze z Google','Uśredniam liczby'],1,'Weryfikacja krzyżowa.']]},
+{n:'Formaty plików',in:'Szef dostał pliki i nie wie, co to. {q} Wpisz NUMER.',h:'Rozszerzenie po kropce mówi, jakiego programu użyć.',Q:[
+[1,'Plik zdjęcie.jpg to…',['obraz','dokument tekstowy','muzyka','program'],1,'jpg = zdjęcie.'],
+[1,'Plik piosenka.mp3 to…',['dźwięk','arkusz','prezentacja','PDF'],1,'mp3 = audio.'],
+[2,'Plik prezentacja.pptx otworzysz w…',['PowerPoincie / Prezentacjach Google','Paincie','Kalkulatorze','Odtwarzaczu muzyki'],1,'pptx = PowerPoint.'],
+[2,'Plik archiwum.zip to…',['spakowane (skompresowane) pliki','film','obraz','program antywirusowy'],1,'ZIP = archiwum.'],
+[3,'Plik „faktura.pdf.exe” to…',['program udający PDF – niebezpieczny','zwykła faktura','obraz','dokument Worda'],1,'Liczy się ostatnie rozszerzenie.'],
+[3,'Który format najlepiej zachowa przezroczyste tło logo?',['PNG','JPG','TXT','MP4'],1,'PNG obsługuje przezroczystość.']]},
+{n:'Kopia zapasowa',in:'Komputer szefa zaczął dziwnie trzeszczeć. {q} Wpisz NUMER.',h:'3-2-1: 3 kopie, 2 nośniki, 1 poza biurem.',Q:[
+[1,'Najprostsza kopia ważnych zdjęć?',['Skopiować je na pendrive lub dysk zewnętrzny','Zostawić tylko na laptopie','Usunąć zbędne','Zmienić nazwy'],1,'Druga kopia poza komputerem.'],
+[2,'Co oznacza zasada 3-2-1?',['3 kopie, 2 różne nośniki, 1 kopia poza domem/biurem','3 hasła, 2 konta, 1 komputer','3 pendrive’y w szufladzie','kopia co 3 lata'],1,'3-2-1.'],
+[2,'Jak często robić kopię ważnych dokumentów firmy?',['Regularnie, np. co tydzień lub automatycznie','Raz w życiu','Tylko po awarii','Nigdy'],1,'Regularność.'],
+[3,'Dlaczego kopia w tym samym folderze to nie kopia?',['Awaria dysku zniszczy oryginał i kopię naraz','Bo zajmuje miejsce','Bo ma inną nazwę','Bo Windows ją usuwa'],1,'Ten sam dysk = to samo ryzyko.'],
+[1,'Gdzie trzymać kopię, by przetrwała pożar w biurze?',['W chmurze lub w innym budynku','Na tym samym biurku','W szufladzie obok','Na Pulpicie'],1,'Poza miejscem pracy.'],
+[3,'Jak sprawdzić, czy kopia działa?',['Spróbować odtworzyć z niej przykładowy plik','Spojrzeć na kolor dysku','Policzyć pliki w Koszu','Nie trzeba sprawdzać'],1,'Test odtworzenia.']]},
+{n:'Zakładki i historia',in:'Szef zgubił ważną stronę. {q} Wpisz NUMER.',h:'Ctrl + H – historia, Ctrl + D – zakładka, Ctrl + Shift + O – menedżer zakładek.',Q:[
+[1,'Jak otworzyć historię przeglądania?',['Ctrl + H','Ctrl + J','Ctrl + P','Ctrl + S'],1,'H jak history.'],
+[1,'Jak dodać stronę do zakładek?',['Ctrl + D lub gwiazdka przy adresie','Ctrl + Z','F5','Alt + F4'],1,'Gwiazdka.'],
+[2,'Jak uporządkować zakładki w foldery?',['Menedżer zakładek / ulubionych','Paint','Ustawienia drukarki','Kosz'],1,'Menedżer zakładek.'],
+[2,'Jak znaleźć stronę oglądaną wczoraj, pamiętając słowo „urlop”?',['Historia → wyszukaj „urlop”','Przewijać Pulpit','Otworzyć Kosz','Restart komputera'],1,'Historia ma wyszukiwarkę.'],
+[3,'Jak mieć te same zakładki na telefonie i komputerze?',['Zalogować się w przeglądarce i włączyć synchronizację','Przepisywać ręcznie','Zrobić zrzut ekranu','Nie da się'],1,'Synchronizacja konta.'],
+[3,'Jak znaleźć słowo „termin” na długiej stronie?',['Ctrl + F','Ctrl + H','Ctrl + T','Ctrl + E'],1,'F jak find.']]},
+{n:'Informacja w liczbach',in:'Szef czyta raport. {q} Wpisz NUMER.',h:'Czytaj osie wykresu, źródło danych i jednostki.',Q:[
+[1,'Na wykresie sprzedaż w 2025 = 200, w 2026 = 300. O ile wzrosła?',['o 100 (50%)','o 300','o 500','spadła'],1,'300−200.'],
+[2,'Wykres słupkowy zaczyna oś od 95, nie od 0. Co z tego wynika?',['Różnice wyglądają na większe niż są naprawdę','Dane są fałszywe','Wykres jest kołowy','Nic'],1,'Ucięta oś.'],
+[2,'„9 na 10 dentystów poleca” – czego brakuje?',['Ilu dentystów pytano i kto robił badanie','Koloru','Logo','Ceny'],1,'Próba i źródło.'],
+[3,'Średnia pensja w firmie to 10 000 zł, ale większość zarabia 4000 zł. Dlaczego?',['Kilka bardzo wysokich pensji zawyża średnią','Błąd w kalkulatorze','Średnia zawsze jest wyższa','Wszyscy zarabiają tyle samo'],1,'Mediana byłaby lepsza.'],
+[1,'Skąd najlepiej brać oficjalne dane statystyczne w Polsce?',['GUS (stat.gov.pl)','Memy','Komentarze','Reklamy'],1,'Główny Urząd Statystyczny.'],
+[3,'Sondaż na 20 osobach pokazuje 80% „za”. Co powiesz?',['Próba jest za mała, by uogólniać','To pewny wynik','To więcej niż 100%','Trzeba dodać 20%'],1,'Mała próba.']]}
+];
+const E2B=[
+{n:'E-mail jak trzeba',in:'Trzeba wysłać ważny e-mail. {q} Wpisz NUMER.',h:'DW – kopia jawna, UDW – kopia ukryta. Temat krótki i konkretny.',Q:[
+[1,'Najlepszy temat maila z CV na stanowisko magazyniera?',['CV – magazynier – Jan Kowalski','hej','(bez tematu)','PILNE!!!!!'],1,'Temat mówi, czego dotyczy mail.'],
+[1,'Gdzie wpisać adres osoby, do której piszesz?',['W polu „Do”','W temacie','W treści','W podpisie'],1,'Pole Do.'],
+[2,'Wysyłasz mail do 30 klientów, którzy się nie znają. Gdzie adresy?',['UDW (ukryta kopia)','DW (kopia jawna)','W temacie','Do – wszyscy razem'],1,'Chroń adresy innych.'],
+[2,'Jak dołączyć plik do maila?',['Ikona spinacza „Załącz plik”','Wkleić ścieżkę w temacie','Zmienić czcionkę','Zrobić zrzut ekranu'],1,'Spinacz.'],
+[3,'Odpowiadasz na mail wysłany do 10 osób, ale chcesz napisać tylko do nadawcy.',['Odpowiedz (nie „Odpowiedz wszystkim”)','Odpowiedz wszystkim','Prześlij dalej','Usuń'],1,'Nie zaśmiecaj skrzynek innym.'],
+[3,'Mail do urzędu zaczynasz od…',['„Szanowni Państwo,”','„Siema”','„Hej ludzie!!!”','bez powitania'],1,'Formalny zwrot.']]},
+{n:'Netykieta',in:'W grupie na czacie zrobiło się nerwowo. {q} Wpisz NUMER.',h:'Kultura w sieci: bez krzyku, szacunek, prywatność innych.',Q:[
+[1,'Co oznacza pisanie WIELKIMI LITERAMI?',['Krzyczenie','Grzeczność','Skrót','Żart'],1,'Wielkie litery = krzyk.'],
+[1,'Czy można udostępnić zdjęcie kolegi bez pytania?',['Nie – trzeba zapytać o zgodę','Tak, zawsze','Tak, jeśli jest śmieszne','Tak, w nocy'],1,'Wizerunek wymaga zgody.'],
+[2,'Ktoś obraża innych na grupie. Co najlepiej zrobić?',['Nie odpowiadać tym samym, zgłosić moderatorowi/administratorowi','Obrazić go mocniej','Udostępnić dalej','Zmienić hasło'],1,'Nie eskaluj, zgłoś.'],
+[2,'Wiadomość do grupy roboczej o 23:30?',['Lepiej zaplanować wysłanie na rano','Wysłać 5 razy','Dodać wykrzykniki','Zadzwonić'],1,'Szacunek dla czasu innych.'],
+[3,'Prześlesz dalej prywatną wiadomość od koleżanki do całej grupy?',['Nie bez jej zgody','Tak, bo była zabawna','Tak, ale bez podpisu','Tak, jeśli krótka'],1,'Prywatność korespondencji.'],
+[3,'Hejt w komentarzach pod Twoim postem. Najlepsza reakcja?',['Spokojnie odpowiedzieć lub zignorować, w razie potrzeby zablokować i zgłosić','Odpisać obraźliwie','Usunąć konto','Opublikować dane hejtera'],1,'Spokój i narzędzia platformy.']]},
+{n:'Wideorozmowa',in:'Za 2 minuty spotkanie online z klientem. {q} Wpisz NUMER.',h:'Sprawdź mikrofon, kamerę, wyciszenie i tło przed spotkaniem.',Q:[
+[1,'Nikt Cię nie słyszy. Co najpierw?',['Sprawdzić, czy mikrofon nie jest wyciszony','Wyłączyć komputer','Zmienić tapetę','Napisać nowe hasło'],1,'Ikona przekreślonego mikrofonu.'],
+[1,'Kiedy wyciszyć mikrofon na spotkaniu?',['Gdy nie mówisz – szczególnie przy hałasie','Nigdy','Tylko gdy mówisz','Na stałe przez cały czas'],1,'Wycisz, gdy słuchasz.'],
+[2,'Jak pokazać klientowi swój ekran?',['Przycisk „Udostępnij ekran”','Obrócić laptopa','Zrobić zdjęcie ekranu telefonem','Wysłać hasło do komputera'],1,'Udostępnianie ekranu.'],
+[2,'W tle jest bałagan. Co zrobić?',['Rozmyć tło lub ustawić wirtualne tło','Wyłączyć prąd','Zmienić czcionkę','Nic'],1,'Efekty tła.'],
+[3,'Klient pyta o link do spotkania. Gdzie go zwykle znajdziesz?',['W zaproszeniu w kalendarzu / mailu','W Koszu','W ustawieniach drukarki','W historii plików'],1,'Zaproszenie.'],
+[3,'Przed udostępnieniem ekranu co warto zrobić?',['Zamknąć prywatne okna i powiadomienia','Zwiększyć głośność','Zmienić język','Wyłączyć Wi-Fi'],1,'Prywatność.']]},
+{n:'E-urząd',in:'Szef chce załatwić sprawę urzędową przez internet. {q} Wpisz NUMER.',h:'Profil Zaufany, mObywatel, gov.pl – oficjalne kanały.',Q:[
+[1,'Czym potwierdzisz tożsamość w e-urzędzie?',['Profilem Zaufanym / e-dowodem / bankowością','Hasłem do Facebooka','Numerem buta','Zdjęciem selfie wysłanym mailem'],1,'Profil Zaufany.'],
+[1,'Aplikacja z cyfrowym dowodem w telefonie to…',['mObywatel','Messenger','Instagram','Spotify'],1,'mObywatel.'],
+[2,'Gdzie bezpiecznie wejść, aby założyć Profil Zaufany?',['Wpisać ręcznie pz.gov.pl / gov.pl','Kliknąć link z SMS-a od nieznajomego','Wyszukać w reklamach','Zapytać na forum'],1,'Oficjalny adres.'],
+[2,'Jak złożyć PIT najprościej online?',['Twój e-PIT na podatki.gov.pl','Wysłać zdjęcie PIT na Messengerze','Faksem','Pocztą gołębią'],1,'Twój e-PIT.'],
+[3,'SMS: „Zapłać 3 zł zaległości za mandat, link: gov-pl.pay24.com”. Co robisz?',['Nie klikam – urzędy mają domenę .gov.pl, sprawdzam w oficjalnym serwisie','Płacę, bo tylko 3 zł','Przesyłam dalej','Odpisuję z danymi karty'],1,'Fałszywa domena.'],
+[3,'Gdzie sprawdzić termin wizyty w urzędzie przez internet?',['Na stronie urzędu / w systemie rezerwacji urzędu','W grze','W SMS-ie od nieznajomego','W Paincie'],1,'Oficjalna strona urzędu.']]},
+{n:'Wspólny dokument',in:'Zespół pisze jeden dokument. {q} Wpisz NUMER.',h:'Dokumenty Google / Word online: udostępnianie, komentarze, sugestie, historia wersji.',Q:[
+[1,'Jak pracować kilka osób jednocześnie nad tekstem?',['Dokumenty Google / Word online z udostępnieniem','Wysyłać plik mailem tam i z powrotem','Drukować i skanować','Przepisywać ręcznie'],1,'Edycja w chmurze.'],
+[1,'Jak zostawić uwagę bez zmieniania tekstu?',['Dodać komentarz','Usunąć akapit','Zmienić czcionkę','Pogrubić wszystko'],1,'Komentarz.'],
+[2,'Jak proponować zmiany, które autor może przyjąć lub odrzucić?',['Tryb Sugerowanie / Śledzenie zmian','Ctrl + Z','Drukowanie','Tryb ciemny'],1,'Sugestie.'],
+[2,'Ktoś skasował połowę dokumentu. Jak odzyskać?',['Historia wersji','Kosz na pulpicie','Restart','Zmiana czcionki'],1,'Wersje.'],
+[3,'Jak dać klientowi możliwość tylko komentowania?',['Udostępnij → rola „Komentujący”','Rola „Edytor”','Wysłać hasło do konta','Zablokować dokument'],1,'Role udostępniania.'],
+[3,'Jak oznaczyć kolegę w komentarzu, by dostał powiadomienie?',['Wpisać @ i jego adres/imię','Napisać WIELKIMI literami','Pogrubić tekst','Zmienić kolor'],1,'Wzmianka @.']]},
+{n:'Kalendarz i spotkania',in:'Trzeba zgrać spotkanie 5 osób. {q} Wpisz NUMER.',h:'Kalendarz Google/Outlook: wydarzenia, zaproszenia, przypomnienia.',Q:[
+[1,'Jak nie zapomnieć o spotkaniu?',['Dodać wydarzenie do kalendarza z przypomnieniem','Zapamiętać','Napisać na dłoni','Liczyć na kolegę'],1,'Przypomnienie.'],
+[2,'Jak zaprosić 5 osób na spotkanie?',['Utworzyć wydarzenie i dodać gości – dostaną zaproszenie','Wysłać 5 SMS-ów z inną godziną','Krzyczeć','Wydrukować plakat'],1,'Goście w wydarzeniu.'],
+[2,'Spotkanie co poniedziałek o 9:00. Jak to ustawić?',['Wydarzenie cykliczne (powtarza się co tydzień)','Wpisywać ręcznie co tydzień','Nie da się','Ustawić budzik w kuchence'],1,'Powtarzanie.'],
+[3,'Jak dodać do zaproszenia link do spotkania online?',['Opcja „Dodaj wideokonferencję” (Meet/Teams) w wydarzeniu','Wkleić link w tytule','Wysłać pocztą','Dodać zdjęcie'],1,'Wideokonferencja w wydarzeniu.'],
+[1,'Gość kliknął „Nie” w zaproszeniu. Co to znaczy?',['Odrzucił zaproszenie','Przyjdzie wcześniej','Przyjdzie z kolegą','Zgubił telefon'],1,'Odpowiedź na zaproszenie.'],
+[3,'Jak udostępnić koledze swój kalendarz, by widział tylko „zajęty/wolny”?',['Udostępnij kalendarz → tylko informacje o dostępności','Wysłać hasło','Zrobić zdjęcie kalendarza','Wydrukować'],1,'Uprawnienia kalendarza.']]},
+{n:'Komunikatory',in:'Firma wybiera komunikator. {q} Wpisz NUMER.',h:'Dopasuj narzędzie do potrzeby i bezpieczeństwa.',Q:[
+[1,'Szybka wiadomość z rodziną za granicą, za darmo?',['WhatsApp / Messenger przez internet','Faks','Telegram papierowy','List polecony'],1,'Komunikator internetowy.'],
+[2,'Zespół w firmie: kanały tematyczne, pliki, spotkania. Co wybrać?',['Microsoft Teams / Slack','Gra online','Paint','Kalkulator'],1,'Narzędzia do pracy zespołowej.'],
+[2,'Na grupie ktoś prosi o kod BLIK „na chwilę”. Co robisz?',['Nie podaję, dzwonię do tej osoby, by sprawdzić','Podaję szybko','Wysyłam dwa kody','Publikuję na grupie'],1,'Przejęte konto = oszustwo BLIK.'],
+[3,'Jak zabezpieczyć konto WhatsApp przed przejęciem?',['Włączyć weryfikację dwuetapową (PIN) w ustawieniach','Zmienić zdjęcie profilowe','Wyłączyć powiadomienia','Usunąć kontakty'],1,'Weryfikacja dwuetapowa.'],
+[1,'Jak wysłać zdjęcie w komunikatorze?',['Ikona spinacza/aparatu w rozmowie','Wpisać nazwę zdjęcia','Zadzwonić','Wydrukować'],1,'Załącznik w czacie.'],
+[3,'Wiadomość głosowa vs tekst w pracy – kiedy tekst jest lepszy?',['Gdy są daty, liczby, adresy do zapamiętania','Zawsze gorszy','Nigdy','Tylko w nocy'],1,'Tekst łatwo przeszukać.']]},
+{n:'Bezpieczna komunikacja',in:'Do biura przyszły podejrzane wiadomości. {q} Wpisz NUMER.',h:'Sprawdzaj nadawcę, linki i nie podawaj haseł ani kodów.',Q:[
+[1,'Mail od „banku” prosi o hasło. Co robisz?',['Nie podaję – bank nigdy nie prosi o hasło mailem','Podaję','Odpisuję z PIN-em','Przesyłam znajomym'],1,'Bank nie pyta o hasło.'],
+[2,'Jak sprawdzić prawdziwy adres linku bez klikania?',['Najechać myszką i zobaczyć adres na dole przeglądarki','Kliknąć szybko','Skopiować do Worda','Nie da się'],1,'Podgląd linku.'],
+[2,'Znajomy pisze z nowego numeru i prosi o przelew.',['Dzwonię na jego stary, znany numer, by sprawdzić','Wysyłam przelew','Wysyłam BLIK','Podaję dane karty'],1,'Weryfikacja innym kanałem.'],
+[3,'Załącznik „faktura.zip” od nieznanej firmy. Co robisz?',['Nie otwieram, zgłaszam jako spam/phishing','Otwieram, bo faktura','Przesyłam do księgowej','Rozpakowuję i uruchamiam'],1,'Nieznane archiwa to ryzyko.'],
+[1,'Co to jest spam?',['Niechciane, masowe wiadomości','Ważny list od szefa','Kopia zapasowa','Hasło'],1,'Niechciane wiadomości.'],
+[3,'Jak zgłosić phishing w Polsce?',['Na stronie incydent.cert.pl lub SMS na 8080','Na Facebooku','Nigdzie','Odpowiadając oszustowi'],1,'CERT Polska.']]},
+{n:'Media społecznościowe',in:'Firma zakłada profil w social media. {q} Wpisz NUMER.',h:'Prywatność, uprawnienia, wizerunek i bezpieczeństwo konta.',Q:[
+[1,'Kto może zobaczyć post „Publiczny”?',['Każdy w internecie','Tylko Ty','Tylko rodzina','Nikt'],1,'Publiczny = wszyscy.'],
+[2,'Jak ograniczyć widoczność prywatnych postów?',['Ustawić odbiorców na „Znajomi” lub listę','Usunąć zdjęcie profilowe','Pisać wielkimi literami','Wylogować się'],1,'Ustawienia odbiorców.'],
+[2,'Ile osób powinno znać hasło do firmowego profilu?',['Nikt – nadaje się role/uprawnienia w ustawieniach strony','Wszyscy pracownicy','Klienci','Rodzina'],1,'Role zamiast hasła.'],
+[3,'Konkurs „udostępnij i wygraj iPhone’a” na nowym profilu z 5 obserwującymi. Co to?',['Najpewniej oszustwo / zbieranie danych','Pewna wygrana','Akcja banku','Promocja urzędu'],1,'Fałszywe konkursy.'],
+[1,'Co zrobić z obraźliwym komentarzem na profilu firmy?',['Ukryć/usunąć i ewentualnie zablokować autora','Odpowiedzieć obraźliwie','Usunąć profil','Udostępnić dalej'],1,'Moderacja.'],
+[3,'Jak sprawdzić, czy profil celebryty jest prawdziwy?',['Znaczek weryfikacji, historia konta, liczba obserwujących','Ładne zdjęcia','Dużo wykrzykników','Prośba o przelew'],1,'Weryfikacja konta.']]}
+];
+const E3B=[
+{n:'Word – ulotka',in:'Ulotka na festyn musi wyjść z drukarni za godzinę. {q} Wpisz NUMER.',h:'Narzędzia główne, Wstawianie, Układ, Projektowanie.',Q:[
+[1,'Jak wstawić zdjęcie do dokumentu?',['Wstawianie → Obrazy','Plik → Drukuj','Recenzja → Pisownia','Widok → Linijka'],1,'Zakładka Wstawianie.'],
+[1,'Jak zmienić kolor napisu?',['Narzędzia główne → Kolor czcionki','Układ → Marginesy','Wstawianie → Tabela','Plik → Zapisz'],1,'Kolor czcionki.'],
+[2,'Jak ustawić stronę poziomo?',['Układ → Orientacja → Pozioma','Ctrl + P','Wstawianie → Kształty','Widok → Powiększ'],1,'Orientacja.'],
+[2,'Zdjęcie „skacze” przy pisaniu tekstu. Co ustawić?',['Zawijanie tekstu (np. Przyległe / Za tekstem)','Kolor tła','Rozmiar czcionki','Język'],1,'Zawijanie tekstu.'],
+[3,'Jak zrobić ulotkę w dwóch kolumnach?',['Układ → Kolumny → Dwie','Wstawić dwie tabele','Spacjami','Nie da się'],1,'Kolumny.'],
+[3,'Drukarnia prosi o plik, który nie „rozjedzie się” u nich. Co wysłać?',['PDF','DOCX bez czcionek','Zrzut ekranu JPG o niskiej jakości','TXT'],1,'PDF zachowuje wygląd.']]},
+{n:'Canva',in:'Trzeba szybko zrobić grafikę na Facebooka. {q} Wpisz NUMER.',h:'Canva: szablony, elementy, tekst, pobieranie w PNG/PDF.',Q:[
+[1,'Od czego najszybciej zacząć w Canvie?',['Od gotowego szablonu','Od pustej kartki zawsze','Od rysowania myszką','Od Excela'],1,'Szablony.'],
+[2,'Jak pobrać projekt jako obraz?',['Udostępnij → Pobierz → PNG/JPG','Ctrl + P','Zrobić zdjęcie ekranu telefonem','Wysłać mailem link do edycji'],1,'Pobierz.'],
+[2,'Jak dodać logo firmy do projektu?',['Prześlij (Uploads) → przeciągnij logo','Wpisać nazwę logo','Narysować od nowa','Nie da się'],1,'Przesłane pliki.'],
+[3,'Element w Canvie ma koronę 👑. Co to znaczy?',['Element płatny (Canva Pro)','Element darmowy','Element zablokowany na zawsze','Logo Canvy'],1,'Korona = Pro.'],
+[1,'Jak zmienić tekst w szablonie?',['Kliknąć dwukrotnie w tekst i wpisać nowy','Usunąć cały projekt','Ctrl + S','Zamknąć kartę'],1,'Edycja tekstu.'],
+[3,'Jak współpracować nad projektem z kolegą?',['Udostępnij → dodaj osobę z uprawnieniem do edycji','Wysłać zrzut ekranu','Podać hasło do konta','Wydrukować'],1,'Udostępnianie.']]},
+{n:'Prawa autorskie',in:'Do ulotki potrzebne jest zdjęcie z internetu. {q} Wpisz NUMER.',h:'Nie każde zdjęcie z Google wolno użyć. Szukaj licencji i podawaj autora.',Q:[
+[1,'Czy każde zdjęcie z Google Grafika można wykorzystać w reklamie?',['Nie – zdjęcia mają autorów i licencje','Tak, zawsze','Tak, jeśli zmniejszę','Tak, jeśli dodam napis'],1,'Prawa autorskie.'],
+[2,'Gdzie szukać darmowych zdjęć do użytku komercyjnego?',['Pexels, Pixabay, Unsplash','Profil znajomego','Okładki gazet','Plakaty filmowe'],1,'Darmowe banki zdjęć.'],
+[2,'Licencja CC BY oznacza…',['Można używać, podając autora','Nie wolno używać','Tylko do celów prywatnych','Trzeba zapłacić'],1,'BY = uznanie autorstwa.'],
+[3,'Licencja CC BY-NC oznacza…',['Można używać z podaniem autora, ale nie komercyjnie','Można sprzedawać','Bez ograniczeń','Tylko w szkole'],1,'NC = non-commercial.'],
+[3,'Jak w Google Grafika znaleźć zdjęcia na licencji CC?',['Narzędzia → Prawa użytkowania → Licencje Creative Commons','Dopisać „za darmo”','Szukać w trybie incognito','Kliknąć „Szczęśliwy traf”'],1,'Filtr praw użytkowania.'],
+[1,'Utwór Mickiewicza z XIX wieku jest…',['w domenie publicznej','zakazany','płatny','tajny'],1,'Prawa autorskie wygasły.']]},
+{n:'Grafika i formaty',in:'Pliki do drukarni mają złe formaty. {q} Wpisz NUMER.',h:'JPG – zdjęcia, PNG – przezroczystość, PDF – druk, SVG – wektor.',Q:[
+[1,'Najlepszy format dla zdjęcia z aparatu?',['JPG','TXT','MP3','DOCX'],1,'JPG.'],
+[2,'Logo z przezroczystym tłem zapisz jako…',['PNG','JPG','BMP','DOC'],1,'PNG.'],
+[2,'Zdjęcie ma 8 MB, a formularz przyjmuje 1 MB. Co zrobić?',['Zmniejszyć rozdzielczość / skompresować zdjęcie','Zmienić nazwę','Zmienić rozszerzenie na .pdf','Wysłać dwa razy'],1,'Kompresja.'],
+[3,'Logo musi być ostre zarówno na wizytówce, jak i na billboardzie. Jaki typ?',['Grafika wektorowa (SVG/PDF)','Mały JPG','Zrzut ekranu','GIF'],1,'Wektor skaluje się bez utraty jakości.'],
+[3,'Zdjęcie po powiększeniu robi się „kwadratowe”. Dlaczego?',['To grafika rastrowa o za małej rozdzielczości','Wirus','Zły monitor','Zły format daty'],1,'Piksele.'],
+[1,'Jak zapisać dokument Worda jako PDF?',['Plik → Zapisz jako → PDF','Zmienić nazwę na .pdf','Wydrukować','Skopiować tekst'],1,'Zapisz jako PDF.']]},
+{n:'Skanowanie telefonem',in:'Trzeba szybko zeskanować umowę. {q} Wpisz NUMER.',h:'Aplikacje: Google Drive (Skanuj), Microsoft Lens, Notatki iPhone.',Q:[
+[1,'Czym zeskanujesz dokument telefonem?',['Dysk Google → Skanuj / Microsoft Lens','Kalkulatorem','Latarką','Radiem'],1,'Aplikacja skanująca.'],
+[2,'Jak połączyć 3 strony umowy w jeden plik?',['Skanować kolejne strony w jednej sesji → zapisz jako PDF','Wysłać 3 osobne zdjęcia','Wydrukować','Nie da się'],1,'Wielostronicowy PDF.'],
+[2,'Skan jest krzywy i z cieniem. Co pomoże?',['Funkcja przycinania i filtr „dokument” w aplikacji','Zmiana dzwonka','Wyłączenie Wi-Fi','Tryb samolotowy'],1,'Kadrowanie i filtr.'],
+[3,'Jak skopiować tekst ze zdjęcia kartki?',['Google Lens → Tekst → Kopiuj','Przepisać ręcznie zawsze','Zmienić nazwę zdjęcia','Wysłać faksem'],1,'Rozpoznawanie tekstu (OCR).'],
+[1,'Jak zeskanować kod QR z ulotki?',['Otworzyć aparat i skierować na kod','Zadzwonić','Napisać SMS','Wydrukować kod'],1,'Aparat czyta QR.'],
+[3,'Skan dowodu do wysłania – na co uważać?',['Wysyłać tylko zaufanym instytucjom, najlepiej z zasłoniętymi zbędnymi danymi','Publikować na Facebooku','Wysyłać każdemu','Wrzucić na forum'],1,'Dane osobowe.']]},
+{n:'Dostępność',in:'Plakat ma być czytelny dla wszystkich. {q} Wpisz NUMER.',h:'Kontrast, duża czcionka, tekst alternatywny, proste słowa.',Q:[
+[1,'Który zestaw kolorów jest najczytelniejszy?',['Czarny tekst na białym tle','Żółty na białym','Jasnoszary na białym','Czerwony na różowym'],1,'Wysoki kontrast.'],
+[2,'Co to jest tekst alternatywny obrazu?',['Opis obrazu dla osób niewidomych (czytniki ekranu)','Podpis autora','Nazwa pliku','Filtr kolorów'],1,'Alt text.'],
+[2,'Czcionka dla seniorów na plakacie?',['Duża, prosta, bezszeryfowa','Mała, ozdobna','Pisana ręcznie','Same wielkie litery w całym tekście'],1,'Czytelność.'],
+[3,'Jak sprawdzić dostępność dokumentu w Wordzie?',['Recenzja → Sprawdź ułatwienia dostępu','Plik → Drukuj','Wstawianie → Ikony','Widok → Makra'],1,'Sprawdzanie dostępności.'],
+[1,'Link w tekście najlepiej opisać jako…',['„Formularz zapisu na festyn”','„kliknij tutaj”','„link”','„>>>”'],1,'Opisowy link.'],
+[3,'Dlaczego nie przekazywać informacji samym kolorem (np. „czerwone = pilne”)?',['Osoby z daltonizmem mogą tego nie zobaczyć','Kolory są drogie','Bo drukarka czarno-biała zawsze','Nie ma powodu'],1,'Daltonizm.']]},
+{n:'Prezentacja',in:'Za 30 minut prezentacja dla klienta. {q} Wpisz NUMER.',h:'Mało tekstu, duże obrazy, jedna myśl na slajd.',Q:[
+[1,'Ile tekstu na jednym slajdzie?',['Mało – kilka krótkich punktów','Cała strona A4','Im więcej, tym lepiej','Żadnych obrazów'],1,'Zasada mało tekstu.'],
+[1,'Jak rozpocząć pokaz slajdów w PowerPoincie?',['F5','F1','Ctrl + S','Alt + F4'],1,'F5.'],
+[2,'Jak dodać ten sam stopkę/logo na wszystkich slajdach?',['Widok → Wzorzec slajdów','Kopiować na każdy slajd','Zrobić zrzut','Nie da się'],1,'Wzorzec.'],
+[2,'Prezentacja na komputerze klienta bez PowerPointa – co zabrać?',['Wersję PDF prezentacji','Tylko plik .pptx','Zdjęcia telefonu','Nic'],1,'PDF jako zapas.'],
+[3,'Jak widzieć notatki, a klient tylko slajdy?',['Widok prezentera','Tryb ciemny','Ctrl + Z','Wydruk'],1,'Widok prezentera.'],
+[3,'Film na slajdzie nie działa u klienta. Jak tego uniknąć?',['Osadzić plik wideo w prezentacji i sprawdzić przed wyjazdem','Linkować do pendrive’a znajomego','Liczyć na szczęście','Nie używać slajdów'],1,'Osadzanie i test.']]},
+{n:'Film i dźwięk',in:'Trzeba zmontować krótki film promocyjny. {q} Wpisz NUMER.',h:'Clipchamp / CapCut: cięcie, napisy, muzyka bez praw autorskich.',Q:[
+[1,'Darmowy program do montażu w Windows 11?',['Clipchamp','Paint','Kalkulator','Notatnik'],1,'Clipchamp.'],
+[2,'Skąd wziąć muzykę do filmu firmowego?',['Biblioteka muzyki bez opłat licencyjnych (np. w Clipchamp / YouTube Audio Library)','Z radia','Z płyty CD','Z cudzego filmu'],1,'Muzyka bez praw.'],
+[2,'Dlaczego warto dodać napisy?',['Wiele osób ogląda bez dźwięku, napisy pomagają też niesłyszącym','Bo film jest dłuższy','Bo tak każe YouTube zawsze','Nie warto'],1,'Dostępność i zasięg.'],
+[3,'Format filmu na Instagram Reels / TikTok?',['Pionowy 9:16','Poziomy 4:3','Kwadrat 1:1 zawsze','Panorama 21:9'],1,'Pion.'],
+[1,'Jak usunąć niepotrzebny fragment nagrania?',['Narzędzie „podziel/przytnij” na osi czasu','Wyłączyć głośnik','Zmienić nazwę pliku','Skopiować film'],1,'Cięcie.'],
+[3,'Film ma 2 GB. Jak go wysłać klientowi?',['Link z chmury (Dysk Google / OneDrive / WeTransfer)','Załącznik w mailu','SMS','Faks'],1,'Duże pliki przez link.']]},
+{n:'Tekst bez błędów',in:'Ulotka ma literówki. {q} Wpisz NUMER.',h:'Sprawdzanie pisowni, słownik, czytanie na głos.',Q:[
+[1,'Co oznacza czerwone podkreślenie w Wordzie?',['Prawdopodobny błąd ortograficzny','Pogrubienie','Link','Nagłówek'],1,'Pisownia.'],
+[2,'Jak sprawdzić pisownię całego dokumentu?',['Recenzja → Edytor / Pisownia (F7)','Ctrl + P','Wstawianie → Tabela','Widok → Siatka'],1,'F7.'],
+[2,'Jak zamienić wszędzie „Lubin” na „Lublin”?',['Znajdź i zamień (Ctrl + H)','Ręcznie, słowo po słowie','Usunąć tekst','Ctrl + Z'],1,'Zamień.'],
+[3,'Słowo „morze” w zdaniu „to morze być prawda” nie jest podkreślone na czerwono. Dlaczego?',['Bo „morze” to poprawne słowo – sprawdzanie pisowni nie wyłapie złego kontekstu','Bo Word nie zna polskiego','Bo to nazwa własna','Bo tekst jest pogrubiony'],1,'Pisownia sprawdza słowa, nie zawsze sens.'],
+
+[1,'Najprostszy sposób na wyłapanie błędów?',['Przeczytać tekst na głos (lub funkcją Czytaj na głos)','Zmniejszyć czcionkę','Pogrubić','Zmienić kolor'],1,'Czytanie na głos.'],
+[3,'Jak poprosić AI o korektę bez zmiany sensu?',['„Popraw tylko błędy ortograficzne i interpunkcyjne, nie zmieniaj treści”','„Napisz nowy tekst”','„Zrób ładniej”','„Skróć o połowę”'],1,'Precyzyjne polecenie.']]}
+];
+const E7B=[
+{n:'Dobre CV',in:'Rekruter przegląda CV przez 7 sekund. {q} Wpisz NUMER.',h:'CV: dane kontaktowe, doświadczenie od najnowszego, umiejętności, klauzula RODO, PDF.',Q:[
+[1,'Jakie zdjęcie do CV?',['Profesjonalne, wyraźne, neutralne tło','Z wakacji w okularach przeciwsłonecznych','Selfie w samochodzie','Grupowe z imprezy'],1,'Profesjonalny wizerunek.'],
+[1,'W jakim formacie wysłać CV?',['PDF','JPG ze zdjęcia telefonem','TXT','ZIP z 10 plikami'],1,'PDF zachowuje układ.'],
+[2,'Kolejność doświadczenia zawodowego w CV?',['Od najnowszego do najstarszego','Od najstarszego','Alfabetycznie','Losowo'],1,'Odwrotna chronologia.'],
+[2,'Jaki adres e-mail do CV?',['jan.kowalski@…','kotek_1985_super@…','imprezowicz@…','bez adresu'],1,'Imię i nazwisko.'],
+[3,'Czego NIE trzeba podawać w CV?',['PESEL i numer dowodu','Telefon','Doświadczenie','Umiejętności'],1,'Zbędne dane wrażliwe.'],
+[3,'Klauzula RODO w CV służy do…',['Zgody na przetwarzanie danych w rekrutacji','Ozdoby','Podania wynagrodzenia','Zastrzeżenia praw autorskich'],1,'Zgoda na przetwarzanie danych.']]},
+{n:'List motywacyjny',in:'Do oferty trzeba dołączyć list motywacyjny. {q} Wpisz NUMER.',h:'List: dlaczego ta firma, czym się wyróżniam, konkretne przykłady, jedna strona.',Q:[
+[1,'Jaka długość listu motywacyjnego?',['Około jednej strony','Pięć stron','Jedno zdanie','Bez limitu'],1,'Krótko i konkretnie.'],
+[2,'Najlepsze otwarcie listu?',['Nawiązanie do konkretnej oferty i firmy','„Szanowni, szukam jakiejkolwiek pracy”','Opis hobby','Żart'],1,'Konkretna oferta.'],
+[2,'Ten sam list do 20 firm bez zmian – dobry pomysł?',['Nie – trzeba dopasować do firmy i stanowiska','Tak, zawsze','Tak, jeśli długi','Tak, jeśli kolorowy'],1,'Personalizacja.'],
+[3,'Jak pokazać umiejętność zamiast tylko ją wymienić?',['Podać przykład z liczbą, np. „obsługiwałem 50 klientów dziennie”','Napisać „jestem super”','Wymienić 20 przymiotników','Dodać emotki'],1,'Konkret i liczby.'],
+[1,'Czym zakończyć list?',['Gotowością do rozmowy i podpisem','Pytaniem o pensję w pierwszym zdaniu','Bez podpisu','Obietnicą prezentu'],1,'Wezwanie do kontaktu.'],
+[3,'Czy można prosić AI o pomoc w liście?',['Tak, ale trzeba dopisać własne fakty i sprawdzić tekst','Nie, nigdy','Tak, bez czytania wysłać','Tylko po angielsku'],1,'AI pomaga, Ty odpowiadasz za treść.']]},
+{n:'Szukanie ofert',in:'Kandydat szuka pracy w Lublinie. {q} Wpisz NUMER.',h:'Portale pracy, filtry, powiadomienia, urząd pracy.',Q:[
+[1,'Gdzie szukać ofert pracy?',['Portale pracy (np. pracuj.pl, OLX Praca), urząd pracy','Tylko w gazecie z 2005 r.','W grach','W spamie'],1,'Portale i urząd pracy.'],
+[2,'Jak nie przegapić nowych ofert?',['Ustawić powiadomienia e-mail dla wyszukiwania','Sprawdzać raz w roku','Czekać na telefon','Nie da się'],1,'Alerty.'],
+[2,'Jak znaleźć oferty tylko w Lublinie i okolicy do 20 km?',['Użyć filtra lokalizacji i odległości','Czytać wszystkie oferty w Polsce','Szukać słowa „praca”','Losowo'],1,'Filtry.'],
+[3,'Gdzie publiczne oferty urzędów pracy z całego kraju?',['Centralna Baza Ofert Pracy (oferty.praca.gov.pl)','Forum anonimowe','Komentarze','Reklamy kredytów'],1,'CBOP.'],
+[1,'Co oznacza w ofercie „UoP”?',['Umowa o pracę','Umowa o pomoc','Urlop opłacony','Ubezpieczenie'],1,'Umowa o pracę.'],
+[3,'Oferta „praca zdalna 5000 zł/tydz., bez doświadczenia, wpłać 200 zł na start”. Co to?',['Oszustwo – uczciwy pracodawca nie pobiera opłat od kandydata','Świetna okazja','Staż','Oferta urzędu'],1,'Płacenie za pracę = oszustwo.']]},
+{n:'Rozmowa online',in:'Za 10 minut rozmowa kwalifikacyjna przez Teams. {q} Wpisz NUMER.',h:'Test sprzętu, tło, światło, strój, przygotowane odpowiedzi.',Q:[
+[1,'Co zrobić 10 minut przed rozmową?',['Sprawdzić kamerę, mikrofon i internet','Zjeść obiad przed kamerą','Wyłączyć komputer','Zmienić tapetę'],1,'Test sprzętu.'],
+[1,'Gdzie patrzeć podczas rozmowy?',['W kamerę, gdy mówisz','W sufit','W telefon','Za okno'],1,'Kontakt wzrokowy.'],
+[2,'Światło przy rozmowie wideo powinno padać…',['Z przodu (na twarz)','Z tyłu (okno za plecami)','Wcale','Tylko z góry'],1,'Okno przed sobą.'],
+[2,'Rekruter pyta o wady. Dobra odpowiedź?',['Prawdziwa drobna wada + co robisz, by ją poprawić','„Nie mam wad”','„Jestem leniwy”','Milczenie'],1,'Szczerość + rozwój.'],
+[3,'Internet przerwał rozmowę. Co robisz?',['Od razu wracasz do spotkania lub piszesz/dzwonisz do rekrutera','Nic','Wysyłasz CV jeszcze raz','Kończysz rekrutację'],1,'Szybki kontakt.'],
+[3,'Jakie pytanie warto zadać na koniec?',['Jak wygląda typowy dzień na tym stanowisku?','Ile dni urlopu na start? (jako pierwsze)','Czy mogę nie przychodzić?','Nie zadawać pytań'],1,'Zainteresowanie pracą.']]},
+{n:'Profil zawodowy',in:'Kandydat zakłada profil na LinkedIn. {q} Wpisz NUMER.',h:'Profesjonalne zdjęcie, nagłówek, doświadczenie, umiejętności, kontakty.',Q:[
+[1,'Co to jest LinkedIn?',['Serwis społecznościowy do kontaktów zawodowych','Gra','Sklep','Komunikator rodzinny'],1,'Sieć zawodowa.'],
+[2,'Dobry nagłówek profilu?',['„Magazynier z uprawnieniami na wózki | 10 lat doświadczenia”','„Szukam czegokolwiek”','„:)”','pusty'],1,'Konkret.'],
+[2,'Dlaczego warto mieć porządny profil?',['Rekruterzy często sprawdzają kandydatów w internecie','Bo trzeba','Dla zabawy','Nie warto'],1,'Rekruterzy szukają.'],
+[3,'Co sprawdzić w swoich publicznych social media przed rekrutacją?',['Czy nie ma kompromitujących, publicznych treści','Liczbę polubień','Kolor tła','Nic'],1,'Wizerunek w sieci.'],
+[1,'Jak wyszukać firmę na LinkedIn?',['Wpisać nazwę w wyszukiwarkę serwisu','Zadzwonić do LinkedIn','Wysłać list','Nie da się'],1,'Wyszukiwarka.'],
+[3,'Wiadomość od „rekrutera” prosi o skan dowodu przed rozmową. Co robisz?',['Nie wysyłam – weryfikuję firmę i osobę innym kanałem','Wysyłam od razu','Wysyłam z PIN-em','Publikuję'],1,'Oszustwa rekrutacyjne.']]},
+{n:'Formularze aplikacyjne',in:'Kandydat wypełnia formularz online. {q} Wpisz NUMER.',h:'Czytaj pola obowiązkowe (*), limity plików, potwierdzenie wysłania.',Q:[
+[1,'Co oznacza gwiazdka * przy polu?',['Pole obowiązkowe','Pole dla VIP','Błąd','Pole na hasło'],1,'Obowiązkowe.'],
+[2,'Formularz przyjmuje plik do 2 MB, a CV ma 6 MB. Co zrobić?',['Zapisać CV jako zoptymalizowany PDF / zmniejszyć zdjęcie w CV','Zmienić nazwę','Wysłać zdjęcie telefonem','Wysłać 3 razy'],1,'Zmniejsz plik.'],
+[2,'Po wysłaniu formularza nie ma potwierdzenia. Co sprawdzić?',['Skrzynkę e-mail (też Spam) i komunikat na stronie','Kosz w komputerze','Historię zakupów','Nic'],1,'Potwierdzenie mailowe.'],
+[3,'Jak nazwać plik z CV?',['CV_Jan_Kowalski.pdf','nowy (2).pdf','skan0001.pdf','asdf.pdf'],1,'Czytelna nazwa.'],
+[1,'Gdzie zapisać login do portalu z ofertami?',['W menedżerze haseł / bezpiecznym miejscu','Na karteczce na monitorze','W publicznym poście','W temacie maila'],1,'Bezpieczne hasła.'],
+[3,'Formularz prosi o oczekiwane wynagrodzenie. Jak podać?',['Widełki brutto/netto po sprawdzeniu stawek na rynku','„Ile dacie”','Kwotę z kosmosu','Nic nie wpisać w polu obowiązkowym'],1,'Sprawdź rynek, podaj widełki.']]},
+{n:'Kompetencje cyfrowe w pracy',in:'Pracodawca pyta o umiejętności cyfrowe. {q} Wpisz NUMER.',h:'Pokaż konkretne narzędzia i przykłady użycia.',Q:[
+[1,'Jak w CV opisać obsługę komputera?',['Wymienić konkretne programy i poziom, np. Excel – tabele, formuły SUMA, wykresy','„Obsługa komputera”','„Znam internet”','Nie pisać'],1,'Konkretne narzędzia.'],
+[2,'Gdzie zdobyć certyfikat kompetencji cyfrowych?',['Kursy i szkolenia (np. to szkolenie), zaświadczenia, platformy e-learningowe','W sklepie spożywczym','Na loterii','Nigdzie'],1,'Szkolenia.'],
+[2,'Co to jest Europass?',['Unijny standard CV i dokumentów kompetencji','Bilet lotniczy','Karta płatnicza','Gra'],1,'Europass CV.'],
+[3,'Jak pokazać umiejętność pracy z AI?',['Opisać konkretne zastosowanie, np. przygotowanie oferty z pomocą AI i jej sprawdzenie','„Znam AI”','Wkleić rozmowę z czatu','Nie wspominać'],1,'Przykład zastosowania.'],
+[1,'Które narzędzie pomaga planować zadania w zespole?',['Trello / Planner / Kalendarz Google','Paint','Kalkulator','Odtwarzacz muzyki'],1,'Narzędzia do planowania.'],
+[3,'Pracodawca chce „znajomości pakietu biurowego”. Co to obejmuje?',['Edytor tekstu, arkusz kalkulacyjny, prezentacje (Word/Excel/PowerPoint lub Google)','Tylko kalkulator','Gry','Social media'],1,'Pakiet biurowy.']]},
+{n:'Oszustwa „na pracę”',in:'Kandydat dostał podejrzane oferty. {q} Wpisz NUMER.',h:'Uczciwy pracodawca nie pobiera opłat, nie prosi o kody, dane karty ani skan dowodu na start.',Q:[
+[1,'„Przelej 99 zł za szkolenie przed rozpoczęciem pracy” – co to?',['Sygnał oszustwa','Normalna praktyka','Premia','Podatek'],1,'Opłaty od kandydata.'],
+[2,'Praca „przy paczkach z domu”: odbierasz paczki i wysyłasz za granicę. Ryzyko?',['Możesz stać się pośrednikiem przestępców („mułem”)','Brak ryzyka','To praca urzędnicza','To wolontariat'],1,'Udział w przestępstwie.'],
+[2,'„Załóż konto bankowe i daj nam do niego dostęp za 500 zł” – co to?',['Oszustwo – konto posłuży do prania pieniędzy','Bonus powitalny','Praca biurowa','Pożyczka'],1,'Konto słupa.'],
+[3,'Rekruter z WhatsAppa prosi o „like’owanie filmów” za pieniądze, a potem o wpłatę „depozytu”. Co to?',['Znane oszustwo zadaniowe – nie wpłacać','Praca marzeń','Program lojalnościowy','Ankieta GUS'],1,'Scam zadaniowy.'],
+[1,'Gdzie sprawdzić firmę przed rozmową?',['KRS/CEIDG, strona firmy, opinie pracowników','Tylko w ogłoszeniu','W horoskopie','Nigdzie'],1,'Rejestry firm.'],
+[3,'Co zrobić, gdy straciłeś pieniądze w fałszywej ofercie?',['Natychmiast kontakt z bankiem, zgłoszenie na policję i do CERT','Czekać','Wpłacić więcej, by odzyskać','Usunąć konto'],1,'Szybka reakcja.']]},
+{n:'Pierwszy dzień w pracy',in:'Nowy pracownik dostał służbowe konto. {q} Wpisz NUMER.',h:'Bezpieczeństwo konta, poczta służbowa, zasady firmy.',Q:[
+[1,'Dostałeś tymczasowe hasło. Co zrobić?',['Zmienić je na własne, silne hasło','Przykleić na monitor','Podać koledze','Zostawić na zawsze'],1,'Zmiana hasła.'],
+[2,'Czy wysyłać pliki firmowe na prywatnego maila, by pracować w domu?',['Nie bez zgody – używać firmowych narzędzi (np. OneDrive firmowy)','Tak, zawsze','Tak, przez Messenger','Tak, na forum'],1,'Zasady bezpieczeństwa firmy.'],
+[2,'Odchodzisz od komputera na przerwę. Co robisz?',['Blokuję ekran Win + L','Zostawiam otwarty','Wyłączam monitor przyciskiem','Zostawiam kartkę z hasłem'],1,'Blokada ekranu.'],
+[3,'Mail od „działu IT” prosi o hasło, bo „aktualizują system”. Co robisz?',['Nie podaję, zgłaszam do prawdziwego działu IT telefonicznie','Podaję','Wysyłam z kopią do szefa','Ignoruję i nikomu nie mówię'],1,'IT nie prosi o hasła.'],
+[1,'Gdzie zapisywać pliki służbowe?',['W miejscach wskazanych przez firmę (dysk sieciowy / chmura firmowa)','Na prywatnym pendrive','Na Pulpicie bez kopii','W Koszu'],1,'Firmowe zasoby.'],
+[3,'Znalazłeś na parkingu pendrive z logo firmy. Co robisz?',['Oddaję do IT, nie podłączam do komputera','Podłączam, żeby sprawdzić czyj','Zabieram do domu','Formatuję'],1,'Nieznane nośniki to ryzyko.']]}
+];
 const ESCT={6:{title:'🖥 Escape room: Awaria w biurze',name:'Awaria w biurze',c:'#ffb020',bank:E6B,
  story:'Złośliwy program <b>GLITCH</b> opanował komputer szefa: pochował pliki, rozregulował Windowsa, popsuł dokumenty i arkusze. Każdy pokój naprawia jeden fragment systemu – przejdźcie 9 pokoi, wykorzystując wszystko z modułu VI, i odzyskajcie sejf z kopią zapasową.',
  intro:{t1:'AWARIA<br>W BIURZE',t2:'SYSTEM ZAINFEKOWANY',msg:'> Tu GLITCH.\n> Pochowałem pliki, rozregulowałem Windowsa i Excela.\n> Za 40 minut szef nie odda raportu…',icon:'<svg class="eye" style="width:min(130px,22vw,16vh)" viewBox="0 0 140 120" aria-hidden="true"><rect x="10" y="10" width="120" height="80" rx="8" fill="#2a1a00" stroke="#ffb020" stroke-width="5"/><rect class="p" x="26" y="30" width="40" height="8" fill="#ffb020"/><rect x="74" y="44" width="40" height="8" fill="#ff5a20"/><rect x="34" y="58" width="56" height="8" fill="#ffb020"/><rect x="55" y="92" width="30" height="12" fill="#ffb020"/><rect x="40" y="104" width="60" height="6" rx="3" fill="#ffb020"/></svg>',end:'Tylko Wy umiecie to naprawić.'}}};
@@ -1476,6 +1741,20 @@ FXD[16]={c:'#ffb020',en:'GLITCH',av:'👾',it:['Pliki','Skróty','Przeglądarka'
  bad:['Błąd! GLITCH rośnie w siłę 👾','Hehe, nie ta odpowiedź!','Dzięki, właśnie zawiesiłem Worda 😈'],fw:'GLITCH usunięty. Komputer szefa działa!',
  msg:['> GLITCH: pliki odnalezione?! Niemożliwe…','> Skróty klawiszowe przywrócone… grr.','> Przeglądarka znów słucha…','> Word naprawiony. Tracę moc…','> Excel znowu liczy poprawnie!','> Dane uporządkowane… 60%…','> Ustawienia przywrócone…','> Schowek odzyskany…','> Drukarka wróciła do pracy!'],fin:'> GLITCH: błąd krytyczny… system przywrócony ✔'};
 const escDigM=(n,t,k)=>String(escM(escH(t+'§'+n,'d'+k))%10),escVerM=(n,t,k)=>String(100+escM(escH(t+'§'+n,'v'+k))%900);
+const _ico=(c,e)=>'<svg class="eye" style="width:min(130px,22vw,16vh)" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" fill="#111" stroke="'+c+'" stroke-width="6"/><text class="p" x="60" y="80" font-size="56" text-anchor="middle">'+e+'</text></svg>';
+Object.assign(ESCT,{
+1:{title:'🌀 Escape room: Zaginiony plik',name:'Zaginiony plik',c:'#3ddc84',bank:E1B,story:'Program <b>CHAOS</b> rozrzucił pliki firmy po całym internecie i podsuwa fałszywe informacje. Szef za 40 minut ma konferencję, a prezentacja zniknęła! Przejdźcie 9 pokoi, wykorzystując wszystko z modułu I (wyszukiwanie, wiarygodność, pliki, chmura, kopie), i odzyskajcie sejf z plikiem.',
+ intro:{t1:'ZAGINIONY<br>PLIK',t2:'DANE ROZPROSZONE',msg:'> Tu CHAOS.\n> Rozrzuciłem pliki szefa po całym internecie.\n> Za 40 minut konferencja… powodzenia w szukaniu 🌀',icon:_ico('#3ddc84','🌀'),end:'Tylko Wy znajdziecie ten plik.'}},
+2:{title:'🎭 Escape room: Afera w czacie',name:'Afera w czacie',c:'#ff4fa3',bank:E2B,story:'Oszust <b>FAKE</b> podszywa się pod firmę w mailach, na czatach i w social mediach. Klienci są zdezorientowani! Przejdźcie 9 pokoi, wykorzystując wszystko z modułu II (e-mail, netykieta, wideorozmowy, e-urząd, współpraca), i zdemaskujcie oszusta.',
+ intro:{t1:'AFERA<br>W CZACIE',t2:'FIRMA PODROBIONA',msg:'> Tu FAKE.\n> Piszę do Waszych klientów w Waszym imieniu.\n> Za 40 minut nikt Wam już nie uwierzy 🎭',icon:_ico('#ff4fa3','🎭'),end:'Tylko Wy możecie przywrócić zaufanie.'}},
+3:{title:'🖨 Escape room: Sabotaż w drukarni',name:'Sabotaż w drukarni',c:'#b36bff',bank:E3B,story:'Złośliwy <b>KLEKS</b> popsuł ulotkę, plakat i film na festyn: krzywe zdjęcia, cudze grafiki bez licencji, literówki. Drukarnia czeka 40 minut! Przejdźcie 9 pokoi, wykorzystując wszystko z modułu III (Word, Canva, prawa autorskie, formaty, dostępność), i uratujcie festyn.',
+ intro:{t1:'SABOTAŻ<br>W DRUKARNI',t2:'PROJEKTY ZNISZCZONE',msg:'> Tu KLEKS.\n> Pomieszałem czcionki, zdjęcia i licencje.\n> Za 40 minut drukarnia odeśle Wam same kleksy 🖨',icon:_ico('#b36bff','🖨'),end:'Tylko Wy uratujecie festyn.'}},
+7:{title:'⏰ Escape room: Rekrutacja na czas',name:'Rekrutacja na czas',c:'#ff7a3d',bank:E7B,story:'Wymarzona oferta pracy wygasa za 40 minut, a <b>DEADLINE</b> rzuca kłody pod nogi: złe CV, podejrzane oferty, awaria przed rozmową online. Przejdźcie 9 pokoi, wykorzystując wszystko z modułu VII, i zdobądźcie zaproszenie na rozmowę.',
+ intro:{t1:'REKRUTACJA<br>NA CZAS',t2:'OFERTA WYGASA',msg:'> Tu DEADLINE.\n> Oferta marzeń zniknie za 40 minut.\n> Tik-tak, tik-tak… ⏰',icon:_ico('#ff7a3d','⏰'),end:'Tylko Wy zdążycie przed terminem.'}}});
+FXD[11]={c:'#3ddc84',en:'CHAOS',av:'🌀',it:['Wyszukiwarka','Fakty','Foldery','Chmura','Źródła','Formaty','Kopia','Zakładki','Liczby'],ic:'📂',lab:'Odzyskane fragmenty pliku',bar:'Siła CHAOSU',nx:['Gdzie ten plik? Może w Koszu? 🌀','Wikipedia mówi, że… ojej, to ja ją edytowałem!','Nazwałem wszystkie pliki „nowy (17)”.','Kopia zapasowa? Haha!','Ten wykres zaczyna się od 95 😏','Fake news to moje hobby.'],bad:['Pudło! CHAOS rośnie 🌀','Błąd – pliki rozsypały się jeszcze bardziej!','Hehe, dzięki za pomoc!'],fw:'CHAOS opanowany. Prezentacja odzyskana!',msg:['> CHAOS: znaleźli operator wyszukiwania?!','> Fałszywka zdemaskowana… grr.','> Foldery uporządkowane…','> Chmura odzyskana!','> Źródła sprawdzone…','> Formaty rozpoznane…','> Kopia zapasowa działa?!','> Zakładki wróciły…','> Liczby się zgadzają…'],fin:'> CHAOS: porządek… zwyciężył ✔'};
+FXD[12]={c:'#ff4fa3',en:'FAKE',av:'🎭',it:['E-mail','Netykieta','Wideo','E-urząd','Dokumenty','Kalendarz','Czat','Bezpieczeństwo','Social media'],ic:'💬',lab:'Odzyskane kanały komunikacji',bar:'Wpływy FAKE',nx:['Właśnie napisałem do Waszego szefa 😈','KLIKNIJ TEN LINK!!!','Zmieniłem Wam tło w Teamsie na kota.','Kto potrzebuje UDW? Wyślę wszystkim!','Podam się za urząd. Uwierzą.','Moja klauzula RODO: brak.'],bad:['Ha! Uwierzyli mi 🎭','Pomyłka! Klienci coraz bardziej zdezorientowani!','Dzięki, właśnie wysłałem spam w Waszym imieniu 😏'],fw:'FAKE zdemaskowany. Klienci znów Wam ufają!',msg:['> FAKE: znają DW i UDW?!','> Netykieta… nudy.','> Mikrofon włączony… szkoda.','> e-Urząd bezpieczny… grr.','> Dokument odzyskany z historii wersji!','> Kalendarz zsynchronizowany…','> Komunikator zabezpieczony…','> Phishing zgłoszony?!','> Profil firmy odzyskany!'],fin:'> FAKE: zostałem zdemaskowany… ✔'};
+FXD[13]={c:'#b36bff',en:'KLEKS',av:'🖨',it:['Ulotka','Canva','Licencje','Formaty','Skan','Dostępność','Prezentacja','Film','Korekta'],ic:'🎨',lab:'Uratowane projekty',bar:'Siła KLEKSA',nx:['Comic Sans na całej ulotce! 🖨','Wziąłem zdjęcie z Google. Kto się dowie?','Żółty tekst na białym – pięknie!','Ten film ma 8 GB. Powodzenia.','Literówki? Jakie literówki?','PNG? JPG? Wszystko jedno!'],bad:['Kleks! Projekt się rozmazał 🖨','Pomyłka – drukarnia odeśle to do poprawki!','Hehe, kolejny kleks!'],fw:'KLEKS pokonany. Festyn uratowany!',msg:['> KLEKS: ulotka wyrównana?!','> Szablon w Canvie… sprytne.','> Licencje sprawdzone… grr.','> Formaty poprawne…','> Skan prosty jak drut!','> Kontrast dobry… niech to!','> Prezentacja gotowa…','> Film zmontowany…','> Ani jednej literówki?!'],fin:'> KLEKS: wszystko czyste… ✔'};
+FXD[17]={c:'#ff7a3d',en:'DEADLINE',av:'⏰',it:['CV','List','Oferty','Rozmowa','Profil','Formularz','Kompetencje','Bezpieczeństwo','Start'],ic:'💼',lab:'Kroki do wymarzonej pracy',bar:'Presja DEADLINE',nx:['Tik-tak… ⏰','Zdjęcie z wakacji do CV? Świetny pomysł!','Ta oferta za 5000 zł/tydz. wygląda legalnie 😏','Rekruter już czeka… a kamera nie działa!','List motywacyjny na 5 stron? Czemu nie.','Mail kotek_1985@… – bardzo profesjonalny!'],bad:['Tik-tak! Czas ucieka ⏰','Pomyłka – rekruter zmarszczył brwi!','Hehe, CV wylądowało w koszu!'],fw:'Zdążyliście! Zaproszenie na rozmowę jest Wasze!',msg:['> DEADLINE: CV wygląda profesjonalnie?!','> List motywacyjny… konkretny. Grr.','> Ofertę znaleźli filtrem…','> Kamera działa, światło z przodu…','> Profil zawodowy gotowy…','> Formularz wysłany…','> Kompetencje opisane konkretnie…','> Oszustwo rozpoznane?!','> Pierwszy dzień… bezpieczny.'],fin:'> DEADLINE: zdążyli przed czasem… ✔'};
 const EM=n=>n==3?'IV':n==5?'V':['','I','II','III','IV','V','VI','VII'][n-10]||'';
 function gEscM(m){const n=10+m,T=ESCT[m],RK='#gra-escape'+m;if(escLock(n,()=>gEscM(m)))return;let st=store.get('escape'+n)||{team:'',t0:0,i:0,pts:0,bad:0,lock:0,hint:{},lost:[],l1:0,end:0,fin:0,open:-1,flash:null};const save=()=>store.set('escape'+n,st);if(!st.t0&&!window['_ei'+n]){e5Intro(()=>{window['_ei'+n]=1;gEscM(m)},T.intro);}
  const V=st.team?(()=>{const v=escBB(T.bank,st,'esc'+n+'used');save();return v})():null,el=()=>Math.round((Date.now()-st.t0)/1000),fmt=s=>(s<0?'−':'')+Math.floor(Math.abs(s)/60)+':'+String(Math.abs(s)%60).padStart(2,'0');
@@ -1758,7 +2037,7 @@ function e5Intro(done,o){o=o||{};const T1=o.t1||'BUNT SZTUCZNEJ<br>INTELIGENCJI'
     setTimeout(()=>{red=0;const k=ov.querySelector('#e5k');k.classList.add('on');tone(70,1.6,'sine',.5,0,28);noise(.9,.5,0);
      setTimeout(()=>{c.insertAdjacentHTML('beforeend','<p style="font-size:22px;margin-top:10px;color:#fff">'+END+'</p><button class="b" id="e5x" type="button" style="margin-top:10px">🔓 Wchodzimy!</button>');ov.querySelector('#e5x').onclick=end;ov.querySelector('#e5x').focus()},1100)},1900)},600)}},38)},1300)}}
 function gRoute(h){const m=h.match(/^gra-(\w+)$/);if(h==='gry'){gry();return true}if(!m)return false;
- const f={phishing:gPhish,pf:gPF,dopasuj:gMatch,quiz:gQuiz,karta:gKarta,haslo:gHaslo,scenki:()=>gScenki(),teren:gTeren,fiszki:fiszki,test:finalTest,klocki:gKlocki,flagi:gFlagi,escape:gEscape3,role:gRole,tablica:gTablica3,ranking:gRanking,sabotaz:gSabotaz,babcia:gBabcia,senior:gSenior,klient:gKlient,wynalazek:gWynal,ankieta:gAnkieta,pojedynek:gPojedynek,pismo:gPismo,regulamin:gRegulamin,rekruter:gRekruter,wklej:gWklej,escape5:gEscape5,escape6:()=>gEscM(6),tablica6:()=>gTabM(6),tablica5:gTablica5,czlowiek:gCzlowiek,korepetycje:gKorep}[m[1]];if(!f)return false;
+ const f={phishing:gPhish,pf:gPF,dopasuj:gMatch,quiz:gQuiz,karta:gKarta,haslo:gHaslo,scenki:()=>gScenki(),teren:gTeren,fiszki:fiszki,test:finalTest,klocki:gKlocki,flagi:gFlagi,escape:gEscape3,role:gRole,tablica:gTablica3,ranking:gRanking,sabotaz:gSabotaz,babcia:gBabcia,senior:gSenior,klient:gKlient,wynalazek:gWynal,ankieta:gAnkieta,pojedynek:gPojedynek,pismo:gPismo,regulamin:gRegulamin,rekruter:gRekruter,wklej:gWklej,escape5:gEscape5,escape6:()=>gEscM(6),tablica6:()=>gTabM(6),escape1:()=>gEscM(1),tablica1:()=>gTabM(1),escape2:()=>gEscM(2),tablica2:()=>gTabM(2),escape3:()=>gEscM(3),tablica3:()=>gTabM(3),escape7:()=>gEscM(7),tablica7:()=>gTabM(7),tablica5:gTablica5,czlowiek:gCzlowiek,korepetycje:gKorep}[m[1]];if(!f)return false;
  if(!document.getElementById('gcss')){const st=document.createElement('style');st.id='gcss';st.textContent=GCSS;document.head.appendChild(st)}f();return true}
 addEventListener('hashchange',()=>document.querySelectorAll('body>.full').forEach(e=>e.remove()));
 
