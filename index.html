@@ -2547,13 +2547,19 @@ function gameLinks(root){kartoteka(root);try{root.querySelectorAll('.box').forEa
  p.innerHTML=hits.map(x=>'<a class="btn" href="#gra-'+x[0]+'">'+x[1]+' '+esc(x[2])+'</a>').join('');b.appendChild(p)})}
 
 const ENVS=[['Komputer','Office na komputerze'],['online','Microsoft 365 online'],['Google','Google']];
+
+function envTokApply(){const e=store.get('env'),k=e==null?0:e;document.querySelectorAll('.envt').forEach(sp=>{try{const o=JSON.parse(sp.dataset.o);sp.textContent=o[k]||o[0]}catch(x){}});document.querySelectorAll('#envbar [data-envb]').forEach(b=>{const on=+b.dataset.envb===k&&e!=null;b.className=on?'btn':'btn ghost';b.setAttribute('aria-pressed',String(on))});const w=document.querySelector('#envbar .envwarn');w&&(w.style.display=e==null?'':'none')}
+function envTok(root){const R=/\{\{([^{}|]*)\|([^{}|]*)\|([^{}|]*)\}\}/g,base=root.body||root,tw=document.createTreeWalker(base,NodeFilter.SHOW_TEXT),L=[];while(tw.nextNode()){if(tw.currentNode.nodeValue.indexOf('{{')>=0)L.push(tw.currentNode)}
+ L.forEach(t=>{const s=t.nodeValue,f=document.createDocumentFragment();let last=0,m;R.lastIndex=0;while((m=R.exec(s))){f.appendChild(document.createTextNode(s.slice(last,m.index)));const sp=document.createElement('span');sp.className='envt';sp.title='Zależy od programu, w którym pracujesz – zmienisz to u góry strony';sp.style.cssText='border-bottom:2px dotted #2e6fb5';sp.dataset.o=JSON.stringify([m[1],m[2],m[3]]);f.appendChild(sp);last=R.lastIndex}f.appendChild(document.createTextNode(s.slice(last)));t.replaceWith(f)});
+ if(document.querySelector('.envt')&&!document.getElementById('envbar')){const a=document.getElementById('app'),h0=a&&a.querySelector('h1'),h=h0&&(h0.closest('.mhead')||h0);if(h){const b=document.createElement('div');b.id='envbar';b.className='gbox';b.style.cssText='border:2px solid #2e6fb5;position:sticky;top:64px;z-index:50;padding:6px 10px;background:var(--card,var(--bg,#fff));background-color:#fff;box-shadow:0 4px 12px #0002;font-size:15px';b.innerHTML='<b>🖥 Pracuję w:</b> '+[['💻 Office na komputerze',0],['🌐 Microsoft 365 online',1],['🟦 Google (Dokumenty, Arkusze, Prezentacje)',2]].map(x=>'<button type="button" class="btn ghost" data-envb="'+x[1]+'" style="padding:3px 9px;margin:2px;font-size:14px">'+x[0]+'</button>').join('')+'<span class="envwarn" style="color:#c0392b;font-weight:bold;margin-left:6px">← wybierz, a instrukcje dopasują się do Twojego programu</span>';h.after(b);b.querySelectorAll('[data-envb]').forEach(x=>x.onclick=()=>{const v=+x.dataset.envb;store.set('env',v);envTokApply();const t=document.querySelector('.envsel button[data-env="'+v+'"]');t&&t.click();try{gmLabels()}catch(e){}})}}
+ envTokApply()}
 function envTables(root){const tabs=[...root.querySelectorAll('table')].filter(t=>{const h=t.querySelector('tr');return h&&/Word \(komputer\)|Excel \(komputer\)|PowerPoint \(komputer\)/.test(h.textContent)});if(!tabs.length)return;
  const apply=()=>{const e=store.get('env');tabs.forEach(t=>t.querySelectorAll('tr').forEach(r=>[...r.children].forEach((c,i)=>{c.style.display=(e===null||e===undefined||i===0||i===e+1)?'':'none'})));
   root.querySelectorAll('.envsel button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.env===e||(b.dataset.env==='all'&&(e===null||e===undefined)))))};
  const bar=document.createElement('div');bar.className='envsel';bar.style.cssText='display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0';
  bar.innerHTML='<b>Pracuję w:</b>'+ENVS.map((x,i)=>'<button class="btn ghost" data-env="'+i+'">'+x[1]+'</button>').join('')+'<button class="btn ghost" data-env="all">Pokaż wszystkie</button>';
  tabs[0].parentNode.insertBefore(bar,tabs[0]);
- bar.querySelectorAll('button').forEach(b=>b.onclick=()=>{store.set('env',b.dataset.env==='all'?null:+b.dataset.env);apply()});apply()}
+ bar.querySelectorAll('button').forEach(b=>b.onclick=()=>{store.set('env',b.dataset.env==='all'?null:+b.dataset.env);apply();try{envTokApply()}catch(e){}});apply()}
 
 /* ---------- klocki LEGO 2D ---------- */
 const KCOL=['#d62d2d','#1e6fd9','#f2b705','#2e9e3e','#f07c18','#ffffff','#3a3a3a','#8e44ad'];
@@ -2746,7 +2752,7 @@ async function modul(n){store.set('last',n);
   const R=[...t.rows].map(r=>[...r.cells].map(c=>c.textContent.trim()));const H=R[0];let out=[];
   R.slice(1).forEach(r=>{if(H.length<=2&&r.slice(1).every(x=>!x))out.push(r[0]+': ');else{const filled=r.slice(1).some(x=>x);out.push(filled||!r[0]?H.map((h,i)=>h+': '+(r[i]||'')).join(' | '):r[0]+' – '+H.slice(1).map(h=>h+': ').join(' | '))}});
   ta.value=(ta.value?ta.value+'\n\n':'')+out.join('\n');ta.dispatchEvent(new Event('input'));ta.focus()});
- pfInline();gameLinks(document);envTables(document);anims(n);
+ pfInline();gameLinks(document);envTables(document);try{envTok(document)}catch(e){}anims(n);
  const notes=store.get('notes')||{};document.querySelectorAll('[data-note]').forEach(t=>{t.value=notes[t.dataset.note]||'';t.addEventListener('input',()=>{const N=store.get('notes')||{};N[t.dataset.note]=t.value;store.set('notes',N)})});
  if('speechSynthesis' in window)document.querySelectorAll('#art h2,#art h3,#art h4,#art .box>.bt').forEach(h=>{const b=document.createElement('button');b.className='say';b.type='button';b.textContent='🔊 Słuchaj';b.setAttribute('aria-label','Czytaj na głos: '+h.textContent);h.appendChild(b)});
  $('#projbtn').addEventListener('click',()=>projector());if($('#slbtn'))$('#slbtn').onclick=()=>slides(n);
